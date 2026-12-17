@@ -1,5 +1,5 @@
 {
-  "last_check": "17/12/2026 19:56:12",
+  "last_check": "17/12/2026 23:19:32",
   "history": {
     "B0FV3JZ618": {
       "discovery_date": "2026-07-18T23:25:23.485030",
@@ -7626,6 +7626,10 @@
         {
           "price": 3199.9,
           "date": "2026-09-30T19:24:58.949891"
+        },
+        {
+          "price": 2999.0,
+          "date": "2026-12-17T23:19:19.903455"
         }
       ]
     },
@@ -39365,6 +39369,10 @@
         {
           "price": 99.99,
           "date": "2026-11-25T10:24:37.433211"
+        },
+        {
+          "price": 96.99,
+          "date": "2026-12-17T23:19:19.903455"
         }
       ]
     },
@@ -47699,6 +47707,10 @@
         {
           "price": 38.38,
           "date": "2026-12-04T21:38:25.860400"
+        },
+        {
+          "price": 38.8,
+          "date": "2026-12-17T23:19:19.903455"
         }
       ]
     },
@@ -59943,684 +59955,1155 @@
           "date": "2026-12-17T19:56:12.165990"
         }
       ]
+    },
+    "B081FKSGPP": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 570.08,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB4652923601": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 43.9,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB4228708877": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 28,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5483516483": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 29.95,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5680026107": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 56.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5616614293": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 22.79,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB4043585510": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 459.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB6181355368": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 59.9,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB8038524576": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 29.89,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB4749982059": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 35.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB4991814217": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 18.64,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB7649016764": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 48.76,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5521337511": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 58.49,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB6488226412": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 59.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB6792345808": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 133.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB7891534334": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 67.12,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5576749719": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 37.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5608826569": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 43.28,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB8059687858": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 19.96,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5214673079": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 24.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB7460364604": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 255.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB7448098520": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 239.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB7985931938": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 29.19,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5576775391": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 37.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5515847041": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 57.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB7047746302": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 49,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB7851314790": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 171.37,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB7416328642": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 144.19,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5106820763": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 78.9,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB7038315932": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 24.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5596635327": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 38.43,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB4960563691": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 229.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB4303707739": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 226.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB7092406368": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 43.59,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB7165233686": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 59.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5439927281": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 46.21,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB4996768769": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 41.77,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB7347674756": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 38.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB7857565472": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 422,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5476217471": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 319.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5590509213": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 50.2,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB7942126942": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 33.06,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB4512430751": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 34.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5439927371": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 46.21,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5509158453": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 44.78,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5283234631": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 18.89,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB7611187300": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 1059.99,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB5373205551": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 53.78,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB4656770178": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 57.39,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB6822170144": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 22.62,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB7970224652": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 248,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
+    },
+    "MLB8020839334": {
+      "discovery_date": "2026-12-17T23:19:19.903455",
+      "price_history": [
+        {
+          "price": 29.08,
+          "date": "2026-12-17T23:19:19.903455"
+        }
+      ]
     }
   },
   "data": [
     {
-      "asin": "MLB6868085052",
-      "title": "Cozinha Modulada Completa Suspensa 301,5cm Milano Multimóveis MP2413",
-      "link": "https://www.mercadolivre.com.br/cozinha-modulada-completa-suspensa-3015cm-milano-multimoveis-mp2413/p/MLB70568752",
-      "current_price": 1799.99,
-      "original_price": 2855.99,
-      "discount": 37.0,
-      "difference": 1056.0,
+      "asin": "MLB7611187300",
+      "title": "Desumidificador De Ar 4l Para Ambientes De 20 A 120 M2 Branco 220v",
+      "link": "https://www.mercadolivre.com.br/desumidificador-de-ar-4l-para-ambientes-de-20-a-120-m2/up/MLBU5152812686",
+      "current_price": 1059.99,
+      "original_price": 1865,
+      "discount": 43.2,
+      "difference": 805.01,
       "criteria": [
-        "R$ 1056.0 desc."
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 3",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_748372-MLA112498842263_052026-AB.webp",
-      "category": "[KITCHEN_CABINETS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB5265122055",
-      "title": "Bicicleta Ergométrica Spinning Profissional Liftness Academia Sport 120 Kg Preto Premium Bike academia para Cardio e Musculação com base",
-      "link": "https://www.mercadolivre.com.br/bicicleta-ergometrica-spinning-profissional-liftness-academia-sport-120-kg-preto-premium-bike-academia-para-cardio-e-musculacao-com-base/p/MLB70516829",
-      "current_price": 455.51,
-      "original_price": 1111,
-      "discount": 59.0,
-      "difference": 655.49,
-      "criteria": [
-        "59.0% OFF",
-        "R$ 655.49 desc."
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_711340-MLA112452944165_052026-AB.webp",
-      "category": "[STATIONARY_BICYCLES]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB4847114269",
-      "title": "Óculos De Sol Rb4165 Justin Classic Marrom Degradê Uv400 Marrom Dourado Marrom Degrade Quadrado",
-      "link": "https://www.mercadolivre.com.br/oculos-de-sol-rb4165-justin-classic-marrom-degrade-uv400/up/MLBU4223372862",
-      "current_price": 279.99,
-      "original_price": 729,
-      "discount": 61.6,
-      "difference": 449.01,
-      "criteria": [
-        "61.6% OFF",
-        "R$ 449.01 desc."
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 5",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_693154-MLB112917517162_072026-AB.webp",
-      "category": "👕 Moda & Acessórios",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB7460364650",
-      "title": "Óculos De Sol Rb3548 Hexagonal Square Metal Uv400 Diversas Preto Dourado Preto / Dourado Retangular 54mm",
-      "link": "https://www.mercadolivre.com.br/oculos-de-sol-rb3548-hexagonal-square-metal-uv400-diversas/up/MLBU4856786186",
-      "current_price": 257,
-      "original_price": 699.99,
-      "discount": 63.3,
-      "difference": 442.99,
-      "criteria": [
-        "63.3% OFF",
-        "R$ 442.99 desc."
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 3",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_863424-MLB115055015970_082026-AB.webp",
-      "category": "👕 Moda & Acessórios",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "B0DKLQT9XR",
-      "title": "Amazon Echo Dot Max (Geração mais recente), smart speaker com Alexa, som envolvente e hub de casa inteligente integrado, ideal para sua sala de estar, Cor Grafite, com Acesso Antecipado à Alexa+",
-      "link": "https://www.amazon.com.br/Novo-Echo-Dot-Max-Preto/dp/B0DKLQT9XR",
-      "current_price": 639.0,
-      "original_price": 999.0,
-      "discount": 36.0,
-      "difference": 360.0,
-      "criteria": [
-        "R$ 360.0 desc."
-      ],
-      "badge": "36% off",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/71HgfqBVvIL._AC_UL210_SR210,210_.jpg",
-      "category": "[DIGITAL_DEVICE_3]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB7970549518",
-      "title": "Ventilador De Teto 36\" Antuvi Silencioso 3 Pás Com Luz Led E Controle Remoto, 6 Níveis Velocidades Bivolt, 1H-2H Função Temporizador Apoio Rotação Direta/Reversa, Para Sala ou Quarto Branco",
-      "link": "https://www.mercadolivre.com.br/ventilador-de-teto-36-antuvi-silencioso-3-pas-com-luz-led-e-controle-remoto-6-niveis-velocidades-bivolt-1h-2h-funcao-temporizador-apoio-rotacao-diretareversa-para-sala-ou-quarto-branco/p/MLB81806448",
-      "current_price": 218.99,
-      "original_price": 559.98,
-      "discount": 60.9,
-      "difference": 340.99,
-      "criteria": [
-        "60.9% OFF",
-        "R$ 340.99 desc."
-      ],
-      "badge": "🟡 ML | 14% VENDIDOS",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_730462-MLB119983842942_112026-AB.webp",
-      "category": "[FANS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB7400505216",
-      "title": "Lampada Led Ventilador De Teto Silencioso Retratil 106cm com Controle Remoto, Branco",
-      "link": "https://www.mercadolivre.com.br/lampada-led-ventilador-de-teto-silencioso-retratil-106cm-com-controle-remoto-branco/p/MLB77155911",
-      "current_price": 389.99,
-      "original_price": 699.99,
-      "discount": 44.3,
-      "difference": 310.0,
-      "criteria": [
-        "44.3% OFF",
-        "R$ 310.0 desc."
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 10",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_832155-MLA116046528387_082026-AB.webp",
-      "category": "[FANS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB6223007496",
-      "title": "Anel Masculino Lepich Banho De Ouro Plaque Antialergico Rubi",
-      "link": "https://produto.mercadolivre.com.br/MLB-6223007496-anel-masculino-lepich-banho-de-ouro-plaque-antialergico-rubi-_JM",
-      "current_price": 586.99,
-      "original_price": 896.9,
-      "discount": 34.6,
-      "difference": 309.91,
-      "criteria": [
-        "R$ 309.91 desc."
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_757402-MLB110516127789_042026-AB.webp",
-      "category": "[RINGS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB4973608819",
-      "title": "Tênis Com Rodinhas Ph007 Plataforma Unissex Rosa 34 Eu",
-      "link": "https://www.mercadolivre.com.br/tenis-com-rodinhas-ph007-plataforma-unissex/up/MLBU4160970779",
-      "current_price": 348.8,
-      "original_price": 619.18,
-      "discount": 43.7,
-      "difference": 270.38,
-      "criteria": [
-        "43.7% OFF"
+        "43.2% OFF",
+        "R$ 805.01 desc."
       ],
       "badge": "🟡 ML | ÚLTIMAS 2",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_871869-CBT113838986891_062026-AB.webp",
-      "category": "👕 Moda & Acessórios",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_792578-MLB122021632106_122026-AB.webp",
+      "category": "[ELECTRIC_DEHUMIDIFIERS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB5323372989",
-      "title": "Ventilador De Coluna Silencioso 100w 5 Pás 3 Velocidades 25 Cm Branco 127v 5",
-      "link": "https://www.mercadolivre.com.br/ventilador-de-coluna-silencioso-100w-5-pas-3-velocidades/up/MLBU5333285179",
-      "current_price": 185.99,
-      "original_price": 419,
-      "discount": 55.6,
-      "difference": 233.01,
+      "asin": "MLB4043585510",
+      "title": "Lente solar unissex de proteção UV Ray-ban Clubmaster 0rb4416",
+      "link": "https://www.mercadolivre.com.br/lente-solar-unissex-de-protecao-uv-ray-ban-clubmaster-0rb4416/p/MLB22811193",
+      "current_price": 459.99,
+      "original_price": 990,
+      "discount": 53.5,
+      "difference": 530.01,
       "criteria": [
-        "55.6% OFF"
+        "53.5% OFF",
+        "R$ 530.01 desc."
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_652184-MLB119539016257_102026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_925466-MLA99984967937_112025-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB7857565472",
+      "title": "Ventilador de Teto Retrátil com Luz LED Controle Remoto Silencioso Motor DC 6 Velocidades 42 Pol Bivolt Brightech",
+      "link": "https://www.mercadolivre.com.br/ventilador-de-teto-retratil-com-luz-led-controle-remoto-silencioso-motor-dc-6-velocidades-42-pol-bivolt-brightech/p/MLB70436097",
+      "current_price": 422,
+      "original_price": 899.9,
+      "discount": 53.1,
+      "difference": 477.9,
+      "criteria": [
+        "53.1% OFF",
+        "R$ 477.9 desc."
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 8",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_611459-MLA119751038927_102026-AB.webp",
       "category": "[FANS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB5149747403",
-      "title": "Tênis Puma Bmw Masculino Confortável Esportivo Leve Promoção Bege 40 Br",
-      "link": "https://www.mercadolivre.com.br/tenis-puma-bmw-masculino-confortavel-esportivo-leve-promocao/up/MLBU4970704743",
-      "current_price": 95,
-      "original_price": 299.99,
-      "discount": 68.3,
-      "difference": 204.99,
+      "asin": "MLB7416328642",
+      "title": "Relógio Masculino Quartzo Multifuncional Dragão 3d Preto",
+      "link": "https://produto.mercadolivre.com.br/MLB-7416328642-relogio-masculino-quartzo-multifuncional-drago-3d-preto-_JM",
+      "current_price": 144.19,
+      "original_price": 613.81,
+      "discount": 76.5,
+      "difference": 469.62,
       "criteria": [
-        "68.3% OFF"
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 2",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_768971-MLB116856659721_082026-AB.webp",
-      "category": "👕 Moda & Acessórios",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB5708618627",
-      "title": "Lixeira Automática Inteligente 14L com Sensor Infravermelho Tampa Automática Sem Toque USB Recarregável Anti Odor",
-      "link": "https://www.mercadolivre.com.br/lixeira-automatica-inteligente-14l-com-sensor-infravermelho-tampa-automatica-sem-toque-usb-recarregavel-anti-odor/p/MLB72199856",
-      "current_price": 59.99,
-      "original_price": 257.99,
-      "discount": 76.7,
-      "difference": 198.0,
-      "criteria": [
-        "76.7% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_784288-MLA111667925646_062026-AB.webp",
-      "category": "[WASTE_BASKETS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB7876067708",
-      "title": "Sapato Scarpin Feminino Benévola Napa Salto Grosso Conforto Marrom Café Avelã Bico Fino 37 Br",
-      "link": "https://www.mercadolivre.com.br/sapato-scarpin-feminino-benevola-napa-salto-grosso-conforto/up/MLBU5628952957",
-      "current_price": 128.97,
-      "original_price": 299.99,
-      "discount": 57.0,
-      "difference": 171.02,
-      "criteria": [
-        "57.0% OFF"
+        "76.5% OFF",
+        "R$ 469.62 desc."
       ],
       "badge": "🟡 ML | ÚLTIMAS 7",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_820781-MLB120777342550_112026-AB.webp",
-      "category": "[HEELS_AND_WEDGES]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_632764-CBT114804372452_082026-AB.webp",
+      "category": "[WRISTWATCHES]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB7372542996",
-      "title": "Sandália Anacapri Salto Bloco Sunset Social Calce Fácil Dourado 35 Br",
-      "link": "https://www.mercadolivre.com.br/sandalia-anacapri-salto-bloco-sunset-social-calce-facil/up/MLBU4641482563",
-      "current_price": 149.99,
-      "original_price": 289.99,
-      "discount": 48.3,
-      "difference": 140.0,
+      "asin": "MLB7448098520",
+      "title": "Óculos De Sol Rb4165 Justin Preto Verde Clássico E Versátil Verde Preto Preto/verde Justin Clássic",
+      "link": "https://www.mercadolivre.com.br/oculos-de-sol-rb4165-justin-preto-verde-classico-e-versatil/up/MLBU4786026241",
+      "current_price": 239.99,
+      "original_price": 699,
+      "discount": 65.7,
+      "difference": 459.01,
       "criteria": [
-        "48.3% OFF"
+        "65.7% OFF",
+        "R$ 459.01 desc."
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 3",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_755763-MLB117874901989_092026-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB7460364604",
+      "title": "Óculos De Sol Rb3548 Hexagonal Square Metal Uv400 Diversas Azul Degrade Dourado Retangular 54mm",
+      "link": "https://www.mercadolivre.com.br/oculos-de-sol-rb3548-hexagonal-square-metal-uv400-diversas/up/MLBU4826643997",
+      "current_price": 255.99,
+      "original_price": 699.99,
+      "discount": 63.4,
+      "difference": 444.0,
+      "criteria": [
+        "63.4% OFF",
+        "R$ 444.0 desc."
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 5",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_849106-MLB118752986720_102026-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB5476217471",
+      "title": "Óculos De Sol  Rb3016 Clubmaster  Estilo Clássico Preto G15 Tartaruga/g15 Preto Club Master",
+      "link": "https://www.mercadolivre.com.br/oculos-de-sol-rb3016-clubmaster-estilo-classico-preto/up/MLBU5728094652",
+      "current_price": 319.99,
+      "original_price": 749.99,
+      "discount": 57.3,
+      "difference": 430.0,
+      "criteria": [
+        "57.3% OFF",
+        "R$ 430.0 desc."
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 5",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_732097-MLB119119183218_112026-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB7970224652",
+      "title": "Ventilador de Teto Branco com 3 Pás, Luz LED e Controle Remoto, 6 Velocidades, 3 Temperaturas de Cor, Brilho Ajustável, Timer, Motor DC Reversível Bivolt para Sala, Quarto, Cozinha e Escritório Tieesa",
+      "link": "https://www.mercadolivre.com.br/ventilador-de-teto-branco-com-3-pas-luz-led-e-controle-remoto-6-velocidades-3-temperaturas-de-cor-brilho-ajustavel-timer-motor-dc-reversivel-bivolt-para-sala-quarto-cozinha-e-escritorio-tieesa/p/MLB80324240",
+      "current_price": 248,
+      "original_price": 599,
+      "discount": 58.6,
+      "difference": 351,
+      "criteria": [
+        "58.6% OFF",
+        "R$ 351 desc."
       ],
       "badge": "🟡 ML | ÚLTIMA!",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_987296-MLB115859513733_082026-AB.webp",
-      "category": "[SANDALS_AND_CLOGS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_707837-MLA117418297116_102026-AB.webp",
+      "category": "[FANS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB4940951961",
-      "title": "Campânula Resistência Aquecedora De Pintinho Inox Blindada Cor Alumínio",
-      "link": "https://www.mercadolivre.com.br/campanula-resistencia-aquecedora-de-pintinho-inox-blindada-cor-aluminio/p/MLB67714324",
-      "current_price": 73.99,
-      "original_price": 199,
-      "discount": 62.8,
-      "difference": 125.01,
+      "asin": "B081FKSGPP",
+      "title": "Suggar Depurador de Ar Slim de Embutir 60Cm Frontal Inox 110V DE61IX",
+      "link": "https://www.amazon.com.br/Depurador-Suggar-slim-embutir-DE61IX/dp/B081FKSGPP",
+      "current_price": 570.08,
+      "original_price": 879.0,
+      "discount": 35.1,
+      "difference": 308.92,
       "criteria": [
-        "62.8% OFF"
+        "R$ 308.92 desc."
+      ],
+      "badge": "35% off",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/51ciFDrjQLL._AC_UL210_SR210,210_.jpg",
+      "category": "[VENT_HOOD]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB4303707739",
+      "title": "Kit 2 Ventilador De Mesa + Lanterna De Trabalho Portatil Preto",
+      "link": "https://www.mercadolivre.com.br/kit-2-ventilador-de-mesa-lanterna-de-trabalho-portatil/up/MLBU3562941656",
+      "current_price": 226.99,
+      "original_price": 489,
+      "discount": 53.6,
+      "difference": 262.01,
+      "criteria": [
+        "53.6% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_799491-MLA110181251621_042026-AB.webp",
-      "category": "[ELECTRIC_HOME_HEATERS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB8012654506",
-      "title": "Mocassim Sapatilha Feminina Respirável  38",
-      "link": "https://www.mercadolivre.com.br/mocassim-sapatilha-feminina-respiravel/up/MLBU5956943364",
-      "current_price": 59.49,
-      "original_price": 178.81,
-      "discount": 66.7,
-      "difference": 119.32,
-      "criteria": [
-        "66.7% OFF"
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 9",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_918997-CBT121789287817_112026-AB.webp",
-      "category": "[FLATS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB8052928788",
-      "title": "Aquecedor De Mãos Cute Owl, 3 Níveis, Aquecimento Rápido, Po Amarelo",
-      "link": "https://www.mercadolivre.com.br/aquecedor-de-maos-cute-owl-3-niveis-aquecimento-rapido-po/up/MLBU6050809238",
-      "current_price": 63.35,
-      "original_price": 181.93,
-      "discount": 65.2,
-      "difference": 118.58,
-      "criteria": [
-        "65.2% OFF"
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 6",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_884153-CBT122378262163_112026-AB.webp",
-      "category": "[ELECTRIC_HOME_HEATERS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB6698344946",
-      "title": "Colcha Cobre Leito Queen Piquet Coração Com Franja Ss Têxtil Branco Coração",
-      "link": "https://www.mercadolivre.com.br/colcha-cobre-leito-queen-piquet-coracao-com-franja-ss-textil/up/MLBU3940161222",
-      "current_price": 89.99,
-      "original_price": 200,
-      "discount": 55.0,
-      "difference": 110.01,
-      "criteria": [
-        "55.0% OFF"
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 9",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_693779-MLB118220037624_102026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_884453-MLB99949161994_122025-AB.webp",
       "category": "❄️ Eletrodomésticos & Casa",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB5542232451",
-      "title": "Conjunto Feminino Cropped Um Ombro Só Com Flores 3d E Calça Pantalona Light Purple Pp",
-      "link": "https://www.mercadolivre.com.br/conjunto-feminino-cropped-um-ombro-so-com-flores-3d-e-calca-pantalona/up/MLBU5824056035",
-      "current_price": 123.48,
-      "original_price": 226.18,
+      "asin": "MLB4960563691",
+      "title": "Tênis adidas Grand Court Lo Para Passeio E Uso Diario Casual Verde 37 Br",
+      "link": "https://www.mercadolivre.com.br/tenis-adidas-grand-court-lo-para-passeio-e-uso-diario-casual/up/MLBU4464550967",
+      "current_price": 229.99,
+      "original_price": 449.99,
+      "discount": 48.9,
+      "difference": 220.0,
+      "criteria": [
+        "48.9% OFF"
+      ],
+      "badge": "🟡 ML | 11% VENDIDOS",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_981470-MLB121340564576_122026-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB4652923601",
+      "title": "Óculos De Sol Redondo Masculino Feminino Uv400 Premium Ibiza Marrom Ibiza",
+      "link": "https://www.mercadolivre.com.br/oculos-de-sol-redondo-masculino-feminino-uv400-premium-ibiza/up/MLBU3934177865",
+      "current_price": 43.9,
+      "original_price": 200,
+      "discount": 78.0,
+      "difference": 156.1,
+      "criteria": [
+        "78.0% OFF"
+      ],
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_914643-MLB112253865219_052026-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB7851314790",
+      "title": "Relógio Mecânico Automático Vazado Aço Masculino Prateado Verde",
+      "link": "https://www.mercadolivre.com.br/relogio-mecanico-automatico-vazado-aco-masculino/up/MLBU5573425253",
+      "current_price": 171.37,
+      "original_price": 313.77,
       "discount": 45.4,
-      "difference": 102.7,
+      "difference": 142.4,
       "criteria": [
         "45.4% OFF"
       ],
-      "badge": "🟡 ML | ÚLTIMAS 8",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_942783-CBT121242335423_112026-AB.webp",
-      "category": "[CLOTHING]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "badge": "🟡 ML | ÚLTIMAS 5",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_702768-CBT119837370583_102026-AB.webp",
+      "category": "[WRISTWATCHES]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB4654948929",
-      "title": "Óculos De Sol Polarizado Uv400 Masculino Feminino Gfmclub Marrom-claro Monaco",
-      "link": "https://www.mercadolivre.com.br/oculos-de-sol-polarizado-uv400-masculino-feminino-gfmclub/up/MLBU3936449903",
-      "current_price": 49.99,
-      "original_price": 150,
-      "discount": 66.7,
-      "difference": 100.01,
+      "asin": "MLB7092406368",
+      "title": "Calça Legging Feminina Forrada Térmica Academia Inverno Preto P",
+      "link": "https://www.mercadolivre.com.br/calca-legging-feminina-forrada-termica-academia-inverno/up/MLBU4200056933",
+      "current_price": 43.59,
+      "original_price": 183,
+      "discount": 76.2,
+      "difference": 139.41,
       "criteria": [
-        "66.7% OFF"
+        "76.2% OFF"
       ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_873797-MLB110343031782_052026-AB.webp",
-      "category": "👕 Moda & Acessórios",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "badge": "🟡 ML | ÚLTIMAS 2",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_653380-MLB121354189205_112026-AB.webp",
+      "category": "[LEGGINGS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB4445274167",
-      "title": "Tênis Esportivo Feminino Actvitta Caminhada Drop 8 Mm Macio",
-      "link": "https://produto.mercadolivre.com.br/MLB-4445274167-tnis-esportivo-feminino-actvitta-caminhada-drop-8-mm-macio-_JM",
-      "current_price": 123.99,
-      "original_price": 219.99,
-      "discount": 43.6,
-      "difference": 96.0,
+      "asin": "MLB6792345808",
+      "title": "Tênis Anacapri Lola Feminino Macio E Flexível Marrom 40 Br",
+      "link": "https://www.mercadolivre.com.br/tenis-anacapri-lola-feminino-macio-e-flexivel/up/MLBU3968929639",
+      "current_price": 133.99,
+      "original_price": 259.99,
+      "discount": 48.5,
+      "difference": 126.0,
       "criteria": [
-        "43.6% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_781844-MLB106723370918_022026-AB.webp",
-      "category": "👕 Moda & Acessórios",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB7809731456",
-      "title": "Sapatilha Infantil Menina Klin Off-white Flores E Strass Off White 25 Br",
-      "link": "https://www.mercadolivre.com.br/sapatilha-infantil-menina-klin-off-white-flores-e-strass/up/MLBU5481900671",
-      "current_price": 117.05,
-      "original_price": 203.9,
-      "discount": 42.6,
-      "difference": 86.85,
-      "criteria": [
-        "42.6% OFF"
+        "48.5% OFF"
       ],
       "badge": "🟡 ML | ÚLTIMAS 4",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_763409-MLB117712629858_102026-AB.webp",
-      "category": "[FLATS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB8007772510",
-      "title": "Chinela Slide Nuvem Sandalia Confortavel Masculina Adulto Azul Antiderrapante 39/40",
-      "link": "https://www.mercadolivre.com.br/chinela-slide-nuvem-sandalia-confortavel-masculina-adulto/up/MLBU5946930904",
-      "current_price": 51.99,
-      "original_price": 136,
-      "discount": 61.8,
-      "difference": 84.01,
-      "criteria": [
-        "61.8% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_728692-MLB122353673495_112026-AB.webp",
-      "category": "[SANDALS_AND_CLOGS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB7965250220",
-      "title": "Vestido Feminino Tubinho Um Ombro Só Em Tule Festa Luxo Vermelho Liso M",
-      "link": "https://www.mercadolivre.com.br/vestido-feminino-tubinho-um-ombro-so-em-tule-festa-luxo/up/MLBU5807011939",
-      "current_price": 77.99,
-      "original_price": 159.9,
-      "discount": 51.2,
-      "difference": 81.91,
-      "criteria": [
-        "51.2% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_708886-MLB121129904219_112026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_823728-MLB120353371939_102026-AB.webp",
       "category": "👕 Moda & Acessórios",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB7236298520",
-      "title": "Sandália Salto Bloco Feminina Beira Rio Confortável Casual Marrom 37",
-      "link": "https://www.mercadolivre.com.br/sandalia-salto-bloco-feminina-beira-rio-confortavel-casual/up/MLBU4418187278",
-      "current_price": 69.99,
-      "original_price": 149.9,
-      "discount": 53.3,
-      "difference": 79.91,
+      "asin": "MLB4996768769",
+      "title": "Sapatilha Bico Fino Com Corrente Feminina Branco 38",
+      "link": "https://www.mercadolivre.com.br/sapatilha-bico-fino-com-corrente-feminina/up/MLBU4574355025",
+      "current_price": 41.77,
+      "original_price": 163.87,
+      "discount": 74.5,
+      "difference": 122.1,
       "criteria": [
-        "53.3% OFF"
+        "74.5% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 5",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_681983-CBT113844541560_072026-AB.webp",
+      "category": "[FLATS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB5106820763",
+      "title": "Campânula Aquecedor De Pintinho Pintainha Aviário Porco Suíno E Pet Resistência Inox 304 Blindada",
+      "link": "https://www.mercadolivre.com.br/campanula-aquecedor-de-pintinho-pintainha-aviario-porco-suino-e-pet-resistencia-inox-304-blindada/p/MLB67830152",
+      "current_price": 78.9,
+      "original_price": 199,
+      "discount": 60.4,
+      "difference": 120.1,
+      "criteria": [
+        "60.4% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_892336-MLB113721120574_072026-AB.webp",
-      "category": "[SANDALS_AND_CLOGS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_707547-MLA121157677382_122026-AB.webp",
+      "category": "[ELECTRIC_HOME_HEATERS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB5575677767",
-      "title": "Ventilador De Mesa Usb Recarregável 5 Velocidades Cinza",
-      "link": "https://www.mercadolivre.com.br/ventilador-escritorio-usb-recargable-5-vels-tactil/p/MLB2087000708",
-      "current_price": 44.54,
-      "original_price": 113.67,
-      "discount": 60.8,
-      "difference": 69.13,
+      "asin": "MLB5373205551",
+      "title": "Suéter Tricô Texturizado Gola Careca Manga Longa Masculino Xxl Multicolored Lisa",
+      "link": "https://www.mercadolivre.com.br/sueter-trico-texturizado-gola-careca-manga-longa-masculino/up/MLBU5487259440",
+      "current_price": 53.78,
+      "original_price": 172.64,
+      "discount": 68.8,
+      "difference": 118.86,
       "criteria": [
-        "60.8% OFF"
+        "68.8% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 4",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_897022-CBT117557673982_102026-AB.webp",
+      "category": "[SWEATSHIRTS_AND_HOODIES]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB7649016764",
+      "title": "Sapatilha Feminina Boneca Rendada Bico Quadrado Preto 42",
+      "link": "https://www.mercadolivre.com.br/sapatilha-feminina-boneca-rendada-bico-quadrado/up/MLBU5216509456",
+      "current_price": 48.76,
+      "original_price": 164.68,
+      "discount": 70.4,
+      "difference": 115.92,
+      "criteria": [
+        "70.4% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 4",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_970434-CBT117738701591_092026-AB.webp",
+      "category": "[FLATS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB5590509213",
+      "title": "Sapatilha Boneca Bico Quadrado Feminina Black Lisa 40",
+      "link": "https://www.mercadolivre.com.br/sapatilha-boneca-bico-quadrado-feminina/up/MLBU5998921530",
+      "current_price": 50.2,
+      "original_price": 165.71,
+      "discount": 69.7,
+      "difference": 115.51,
+      "criteria": [
+        "69.7% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 9",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_779438-CBT122056924311_112026-AB.webp",
+      "category": "[FLATS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB5608826569",
+      "title": "Chapéu Guarda Chuva Mãos Livres Dupla Camada Para Sol E Chuva Unissex Beige M Lisa",
+      "link": "https://www.mercadolivre.com.br/chapeu-guarda-chuva-maos-livres-dupla-camada-para-sol-e-chuva-unissex/up/MLBU5987871723",
+      "current_price": 43.28,
+      "original_price": 154.52,
+      "discount": 72.0,
+      "difference": 111.24,
+      "criteria": [
+        "72.0% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 5",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_919209-CBT122353348677_112026-AB.webp",
+      "category": "[HATS_AND_CAPS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB7165233686",
+      "title": "Anel Princesas Prata 925 Feminino Zirconia Colorida Luxo Cinderela 12",
+      "link": "https://www.mercadolivre.com.br/anel-princesas-prata-925-feminino-zirconia-colorida-luxo/up/MLBU4322093812",
+      "current_price": 59.99,
+      "original_price": 133.9,
+      "discount": 55.2,
+      "difference": 73.91,
+      "criteria": [
+        "55.2% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMA!",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_714818-MLB113283772236_072026-AB.webp",
+      "category": "[RINGS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB6488226412",
+      "title": "Estante Multiuso 5 Prateleiras Organizador Sapateira Caixa Preta Resistente Metal Plástico E Tnt",
+      "link": "https://www.mercadolivre.com.br/estante-multiuso-5-prateleiras-organizador-sapateira-caixa/up/MLBU3850719101",
+      "current_price": 59.99,
+      "original_price": 129,
+      "discount": 53.5,
+      "difference": 69.01,
+      "criteria": [
+        "53.5% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 9",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_801070-MLB115477284985_082026-AB.webp",
+      "category": "[SHELVES]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB5515847041",
+      "title": "Ventilador De Teto 60w Led E27 Forte Econômico Silencioso 53 Cm Branco 127/220v 6",
+      "link": "https://www.mercadolivre.com.br/ventilador-de-teto-60w-led-e27-forte-economico-silencioso/up/MLBU5819927998",
+      "current_price": 57.99,
+      "original_price": 119.99,
+      "discount": 51.7,
+      "difference": 62.0,
+      "criteria": [
+        "51.7% OFF"
+      ],
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_799520-MLB120872376933_112026-AB.webp",
+      "category": "[FANS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB7347674756",
+      "title": "Chinelo Dijean Tira Envernizada 282 Macio Leve Bege 37 Br",
+      "link": "https://www.mercadolivre.com.br/chinelo-dijean-tira-envernizada-282-macio-leve/up/MLBU4625265334",
+      "current_price": 38.99,
+      "original_price": 99.99,
+      "discount": 61.0,
+      "difference": 61.0,
+      "criteria": [
+        "61.0% OFF"
       ],
       "badge": "🟡 ML | ÚLTIMAS 6",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_922079-CBT120044371738_112026-AB.webp",
-      "category": "❄️ Eletrodomésticos & Casa",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB1588936591",
-      "title": "Vestidos Evangelicos De Renda Com Bojo Tubinho",
-      "link": "https://produto.mercadolivre.com.br/MLB-1588936591-vestidos-evangelicos-de-renda-com-bojo-tubinho-_JM",
-      "current_price": 74.89,
-      "original_price": 140,
-      "discount": 46.5,
-      "difference": 65.11,
-      "criteria": [
-        "46.5% OFF"
-      ],
-      "badge": "🟡 ML | 12% VENDIDOS",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_965896-MLB73177079440_122023-AB.webp",
-      "category": "👕 Moda & Acessórios",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB5188834105",
-      "title": "Sandália Salto Feminina Beira Rio Elástico Elegante Casual Marrom 38",
-      "link": "https://www.mercadolivre.com.br/sandalia-salto-feminina-beira-rio-elastico-elegante-casual/up/MLBU5081981127",
-      "current_price": 69.59,
-      "original_price": 129.9,
-      "discount": 46.4,
-      "difference": 60.31,
-      "criteria": [
-        "46.4% OFF"
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 2",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_757867-MLB117205181149_092026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_990379-MLB123055817677_122026-AB.webp",
       "category": "[SANDALS_AND_CLOGS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB4833700389",
-      "title": "Tênis Corrida Com Placa De Carbono Leves Unissex Branco Plain 10 Us",
-      "link": "https://www.mercadolivre.com.br/tenis-corrida-com-placa-de-carbono-leves-unissex/up/MLBU4180560153",
-      "current_price": 74.84,
-      "original_price": 132.54,
-      "discount": 43.5,
-      "difference": 57.7,
+      "asin": "MLB7047746302",
+      "title": "2 Essências + Difusor Aromatizador Elétrico Via Aroma Kit Breeze / Peonia Garden 127/220v",
+      "link": "https://www.mercadolivre.com.br/2-essencias-difusor-aromatizador-eletrico-via-aroma-kit/up/MLBU4159105489",
+      "current_price": 49,
+      "original_price": 109.9,
+      "discount": 55.4,
+      "difference": 60.9,
       "criteria": [
-        "43.5% OFF"
+        "55.4% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 5",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_900659-MLB116791114084_092026-AB.webp",
+      "category": "[ELECTRIC_OIL_DIFFUSERS_HUMIDIFIERS_AND_VAPORIZERS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB6181355368",
+      "title": "Sandália Feminina Beira Rio Casual Pingente Moda Verão Leve Marrom 36",
+      "link": "https://www.mercadolivre.com.br/sandalia-feminina-beira-rio-casual-pingente-moda-verao-leve/up/MLBU3744590070",
+      "current_price": 59.9,
+      "original_price": 119.9,
+      "discount": 50.0,
+      "difference": 60.0,
+      "criteria": [
+        "50.0% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 8",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_726356-MLB105235069411_012026-AB.webp",
+      "category": "[SANDALS_AND_CLOGS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB5521337511",
+      "title": "Ventilador de Teto SHR com Controle Remoto Branco 6 Pás Bivolt com Luz LED",
+      "link": "https://www.mercadolivre.com.br/ventilador-de-teto-shr-com-controle-remoto-branco-6-pas-bivolt-com-luz-led/p/MLB57799385",
+      "current_price": 58.49,
+      "original_price": 115,
+      "discount": 49.1,
+      "difference": 56.51,
+      "criteria": [
+        "49.1% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_749892-CBT112785581138_072026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_617502-MLA95641407951_102025-AB.webp",
+      "category": "[FANS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB5680026107",
+      "title": "Macacão Longo Pantalona Tomara Que Caia Com Lastex Casual Vermelho Cereja 36 Ao 44",
+      "link": "https://www.mercadolivre.com.br/macacao-longo-pantalona-tomara-que-caia-com-lastex-casual/up/MLBU6202929681",
+      "current_price": 56.99,
+      "original_price": 110,
+      "discount": 48.2,
+      "difference": 53.01,
+      "criteria": [
+        "48.2% OFF"
+      ],
+      "badge": "🟡 ML | 11% VENDIDOS",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_603154-MLB121680974962_122026-AB.webp",
+      "category": "[JUMPSUITS_AND_OVERALLS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB7891534334",
+      "title": "Vestido Feminino Regata Longo Alça Ajustável Com Bolso Moda Verde G",
+      "link": "https://www.mercadolivre.com.br/vestido-feminino-regata-longo-alca-ajustavel-com-bolso-moda/up/MLBU5660829925",
+      "current_price": 67.12,
+      "original_price": 119.9,
+      "discount": 44.0,
+      "difference": 52.78,
+      "criteria": [
+        "44.0% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 4",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_752580-MLB118598934302_102026-AB.webp",
       "category": "👕 Moda & Acessórios",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB7523865688",
-      "title": "Anel Meia Aliança Prata 925 Fino E Delicado Azul 12",
-      "link": "https://www.mercadolivre.com.br/anel-meia-alianca-prata-925-fino-e-delicado/up/MLBU4973649236",
-      "current_price": 47.49,
-      "original_price": 103.8,
-      "discount": 54.2,
-      "difference": 56.31,
+      "asin": "MLB5509158453",
+      "title": "Ventilador Portátil De Mão 100 Velocidades Led Verde",
+      "link": "https://www.mercadolivre.com.br/ventilador-portatil-de-mao-100-velocidades-led/up/MLBU5805265598",
+      "current_price": 44.78,
+      "original_price": 96.94,
+      "discount": 53.8,
+      "difference": 52.16,
       "criteria": [
-        "54.2% OFF"
+        "53.8% OFF"
       ],
-      "badge": "🟡 ML | ÚLTIMAS 2",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_900475-MLB115401910734_082026-AB.webp",
-      "category": "[RINGS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "badge": "🟡 ML | ÚLTIMAS 6",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_902866-CBT119091268262_112026-AB.webp",
+      "category": "❄️ Eletrodomésticos & Casa",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB7432636976",
-      "title": "Carregador Parede 240W Turbo GaN Dual Porta USB-C USB-A Super Rápido Bivolt Fosco Amarelo",
-      "link": "https://www.mercadolivre.com.br/carregador-parede-240w-turbo-gan-dual-porta-usb-c-usb-a-super-rapido-bivolt-fosco-amarelo/p/MLB76400136",
-      "current_price": 32.99,
-      "original_price": 79.9,
-      "discount": 58.7,
-      "difference": 46.91,
+      "asin": "MLB4228708877",
+      "title": "Roupa Feminina Pacote Surpresa Vestido Conjunto Atacado",
+      "link": "https://produto.mercadolivre.com.br/MLB-4228708877-roupa-feminina-pacote-surpresa-vestido-conjunto-atacado-_JM",
+      "current_price": 28,
+      "original_price": 78.9,
+      "discount": 64.5,
+      "difference": 50.9,
       "criteria": [
-        "58.7% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_798066-MLA118829893698_102026-AB.webp",
-      "category": "[MOBILE_DEVICE_CHARGERS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB5647427383",
-      "title": "Boné Corrida E Academia Tecido Dryfit Respirável Unissex Verde-claro Un Liso",
-      "link": "https://www.mercadolivre.com.br/bone-corrida-e-academia-tecido-dryfit-respiravel-unissex/up/MLBU6106984643",
-      "current_price": 31.72,
-      "original_price": 78,
-      "discount": 59.3,
-      "difference": 46.28,
-      "criteria": [
-        "59.3% OFF"
+        "64.5% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_844967-MLB121238841302_122026-AB.webp",
-      "category": "[HATS_AND_CAPS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_818171-MLB87978854105_072025-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB4165727277",
-      "title": "Sandália Feminina Rasteira Esfera Fivela Moderna Festa",
-      "link": "https://produto.mercadolivre.com.br/MLB-4165727277-sandalia-feminina-rasteira-esfera-fivela-moderna-festa-_JM",
+      "asin": "MLB5214673079",
+      "title": "Sapatilha Infantil Casual Luxo Verniz Laço 2 Em 1 Removível Dourado/laço Frente 22 Br Menina",
+      "link": "https://www.mercadolivre.com.br/sapatilha-infantil-casual-luxo-verniz-laco-2-em-1-removivel/up/MLBU5129853691",
+      "current_price": 24.99,
+      "original_price": 74.86,
+      "discount": 66.6,
+      "difference": 49.87,
+      "criteria": [
+        "66.6% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 5",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_940319-MLB117472798469_092026-AB.webp",
+      "category": "[FLATS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB4749982059",
+      "title": "Sandália Rasteira Feminina Verão Com Brilho Boho Confortável Preto 35 Br",
+      "link": "https://www.mercadolivre.com.br/sandalia-rasteira-feminina-verao-com-brilho-boho-confortavel/up/MLBU4056629501",
       "current_price": 35.99,
-      "original_price": 78.97,
+      "original_price": 78.99,
       "discount": 54.4,
-      "difference": 42.98,
+      "difference": 43.0,
       "criteria": [
         "54.4% OFF"
       ],
-      "badge": "🟡 ML | ÚLTIMAS 4",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_761257-MLB90287248347_082025-AB.webp",
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_939925-MLB112949666835_062026-AB.webp",
       "category": "[SANDALS_AND_CLOGS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB5573555885",
-      "title": "Vestido  Longo Elegante Decotado Luxuoso Chic Festa Preto Liso Gg",
-      "link": "https://www.mercadolivre.com.br/vestido-longo-elegante-decotado-luxuoso-chic-festa/up/MLBU5953340236",
-      "current_price": 57.99,
-      "original_price": 99.9,
-      "discount": 42.0,
-      "difference": 41.91,
+      "asin": "MLB4656770178",
+      "title": "Óculos De Sol Club Quadrado Master Retrô Original Uv400",
+      "link": "https://produto.mercadolivre.com.br/MLB-4656770178-oculos-de-sol-club-quadrado-master-retr-original-uv400-_JM",
+      "current_price": 57.39,
+      "original_price": 99.99,
+      "discount": 42.6,
+      "difference": 42.6,
       "criteria": [
-        "42.0% OFF"
+        "42.6% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_614173-MLB121760834537_112026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_810977-MLB123561714355_122026-AB.webp",
       "category": "👕 Moda & Acessórios",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB6407896652",
-      "title": "Pantufa Chinelo De Quarto Unissex Ultra Macio Borracha Eva",
-      "link": "https://produto.mercadolivre.com.br/MLB-6407896652-pantufa-chinelo-de-quarto-unissex-ultra-macio-borracha-eva-_JM",
-      "current_price": 20.29,
-      "original_price": 59.99,
-      "discount": 66.2,
-      "difference": 39.7,
+      "asin": "MLB4512430751",
+      "title": "Pantufa Nuvem Antiderrapante Ultra Macio Leve Forrada Fofa Marrom Liso 39.40 Br",
+      "link": "https://www.mercadolivre.com.br/pantufa-nuvem-antiderrapante-ultra-macio-leve-forrada-fofa/up/MLBU3835055894",
+      "current_price": 34.99,
+      "original_price": 69.9,
+      "discount": 49.9,
+      "difference": 34.91,
       "criteria": [
-        "66.2% OFF"
+        "49.9% OFF"
       ],
-      "badge": "🟡 ML | ÚLTIMAS 4",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_827592-MLB107375928790_032026-AB.webp",
+      "badge": "🟡 ML | ÚLTIMAS 3",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_961967-MLB107639373628_032026-AB.webp",
       "category": "[SLIPPERS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB7824159012",
-      "title": "Sandália Anabela Slide Feminina Verão Branco 37",
-      "link": "https://www.mercadolivre.com.br/sandalia-anabela-slide-feminina-verao/up/MLBU5559241322",
-      "current_price": 38.95,
-      "original_price": 78.01,
-      "discount": 50.1,
-      "difference": 39.06,
+      "asin": "MLB5439927281",
+      "title": "Chinelo Coca-cola Marina Bay Confortável Casual Leve Lilás 33 Br",
+      "link": "https://www.mercadolivre.com.br/chinelo-coca-cola-marina-bay-confortavel-casual-leve/up/MLBU5597907181",
+      "current_price": 46.21,
+      "original_price": 79.99,
+      "discount": 42.2,
+      "difference": 33.78,
       "criteria": [
-        "50.1% OFF"
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 2",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_763928-CBT117909006174_102026-AB.webp",
-      "category": "[SANDALS_AND_CLOGS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB5506486173",
-      "title": "10 Un 19cm Prato Sobremesa Descartável De Luxo Metalizado Branco / Borda Dourada",
-      "link": "https://www.mercadolivre.com.br/10-un-19cm-prato-sobremesa-descartavel-de-luxo-metalizado/up/MLBU5747526083",
-      "current_price": 45.99,
-      "original_price": 81.41,
-      "discount": 43.5,
-      "difference": 35.42,
-      "criteria": [
-        "43.5% OFF"
+        "42.2% OFF"
       ],
       "badge": "🟡 ML | ÚLTIMA!",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_765848-MLB120751835883_112026-AB.webp",
-      "category": "[DISPOSABLE_PLATES]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_992492-MLB119935766713_102026-AB.webp",
+      "category": "[SANDALS_AND_CLOGS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB7861728148",
-      "title": "Chinelo Coca Cola Flam Casual Confortável Moderno Preto 35 Br",
-      "link": "https://www.mercadolivre.com.br/chinelo-coca-cola-flam-casual-confortavel-moderno/up/MLBU5645123284",
+      "asin": "MLB5439927371",
+      "title": "Chinelo Coca-cola Marina Bay Confortável Casual Leve Branco 37 Br",
+      "link": "https://www.mercadolivre.com.br/chinelo-coca-cola-marina-bay-confortavel-casual-leve/up/MLBU5597905781",
       "current_price": 46.21,
       "original_price": 79.99,
       "discount": 42.2,
@@ -60629,142 +61112,142 @@
         "42.2% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_722557-MLB118288897344_102026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_707023-MLB118289445574_102026-AB.webp",
       "category": "[SANDALS_AND_CLOGS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB4293624667",
-      "title": "Rasteirinha Moleca Feminina Tira Strass Brilho Confortável",
-      "link": "https://produto.mercadolivre.com.br/MLB-4293624667-rasteirinha-moleca-feminina-tira-strass-brilho-confortavel-_JM",
-      "current_price": 37.29,
-      "original_price": 69.9,
-      "discount": 46.7,
-      "difference": 32.61,
-      "criteria": [
-        "46.7% OFF"
-      ],
-      "badge": "🟡 ML | 26% VENDIDOS",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_646722-MLB97572149803_112025-AB.webp",
-      "category": "[SANDALS_AND_CLOGS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB5210043131",
-      "title": "Kit 3 Blusa Suplex Decote Quadrado Regata Feminina Lisa Preto/branco/marrom 36 - 38",
-      "link": "https://www.mercadolivre.com.br/kit-3-blusa-suplex-decote-quadrado-regata-feminina-lisa/up/MLBU5121682405",
-      "current_price": 47.99,
-      "original_price": 79.99,
-      "discount": 40.0,
-      "difference": 32.0,
-      "criteria": [
-        "40.0% OFF"
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 4",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_763208-MLB115952190812_092026-AB.webp",
-      "category": "👕 Moda & Acessórios",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB5621270767",
-      "title": "Rasteirinha Slide Feminina Tiras Cruzadas Black 37",
-      "link": "https://www.mercadolivre.com.br/rasteirinha-slide-feminina-tiras-cruzadas/up/MLBU6079771048",
-      "current_price": 37.27,
-      "original_price": 68.26,
-      "discount": 45.4,
-      "difference": 30.99,
-      "criteria": [
-        "45.4% OFF"
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 4",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_983584-CBT120786555278_112026-AB.webp",
-      "category": "[SLIPPERS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB5621233589",
-      "title": "Rasteirinha Slide Feminina Tiras Cruzadas Red 43",
-      "link": "https://www.mercadolivre.com.br/rasteirinha-slide-feminina-tiras-cruzadas/up/MLBU6021197937",
-      "current_price": 36.93,
-      "original_price": 67.74,
+      "asin": "MLB5596635327",
+      "title": "Mini Ventilador Clip Para Esfriar Comida Usb Verde",
+      "link": "https://www.mercadolivre.com.br/mini-ventilador-clip-para-esfriar-comida-usb/up/MLBU6015638314",
+      "current_price": 38.43,
+      "original_price": 70.45,
       "discount": 45.5,
-      "difference": 30.81,
+      "difference": 32.02,
       "criteria": [
         "45.5% OFF"
       ],
-      "badge": "🟡 ML | ÚLTIMAS 6",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_736008-CBT122572325437_112026-AB.webp",
-      "category": "[SLIPPERS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "badge": "🟡 ML | ÚLTIMAS 5",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_850959-CBT123188313213_122026-AB.webp",
+      "category": "❄️ Eletrodomésticos & Casa",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB7950095944",
-      "title": "Chinelo Slide Feminino Em Eva Plataforma Leve Brown Lisa 37 Eu",
-      "link": "https://www.mercadolivre.com.br/chinelo-slide-feminino-em-eva-plataforma-leve/up/MLBU5777522983",
-      "current_price": 33,
-      "original_price": 60.47,
+      "asin": "MLB5576749719",
+      "title": "Kit Difusor Elétrico Via Aroma Standard + Uma Essência Flor De Algodão 127/220v",
+      "link": "https://www.mercadolivre.com.br/kit-difusor-eletrico-via-aroma-standard-uma-essencia/up/MLBU5905981341",
+      "current_price": 37.99,
+      "original_price": 68.99,
+      "discount": 44.9,
+      "difference": 31.0,
+      "criteria": [
+        "44.9% OFF"
+      ],
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_943579-MLB121816585753_112026-AB.webp",
+      "category": "[ELECTRIC_OIL_DIFFUSERS_HUMIDIFIERS_AND_VAPORIZERS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB5576775391",
+      "title": "Kit Difusor Elétrico Via Aroma Standard + Uma Essência Madeira Oriental 127/220v",
+      "link": "https://www.mercadolivre.com.br/kit-difusor-eletrico-via-aroma-standard-uma-essencia/up/MLBU5905986003",
+      "current_price": 37.99,
+      "original_price": 68.99,
+      "discount": 44.9,
+      "difference": 31.0,
+      "criteria": [
+        "44.9% OFF"
+      ],
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_656811-MLB121815021723_112026-AB.webp",
+      "category": "[ELECTRIC_OIL_DIFFUSERS_HUMIDIFIERS_AND_VAPORIZERS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB5483516483",
+      "title": "Pijama Feminino Curto Short Doll Sensual Suede Liso/estampa Rosa Bb Liso,estampa G",
+      "link": "https://www.mercadolivre.com.br/pijama-feminino-curto-short-doll-sensual-suede-lisoestampa/up/MLBU5694907849",
+      "current_price": 29.95,
+      "original_price": 59.9,
+      "discount": 50.0,
+      "difference": 29.95,
+      "criteria": [
+        "50.0% OFF"
+      ],
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_949418-MLB121470550757_112026-AB.webp",
+      "category": "[PAJAMAS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB7942126942",
+      "title": "Óculos De Sol Kit 6 Feminino Retangulares Multicolor",
+      "link": "https://www.mercadolivre.com.br/oculos-de-sol-kit-6-feminino-retangulares/up/MLBU5815024642",
+      "current_price": 33.06,
+      "original_price": 60.58,
       "discount": 45.4,
-      "difference": 27.47,
+      "difference": 27.52,
+      "criteria": [
+        "45.4% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 7",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_765573-CBT119147655268_112026-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB8038524576",
+      "title": "Boné De Beisebol Ajustável Unissex Com Aplique Decorativo De Âncora Cinza-escuro 56-60cm Geométrico",
+      "link": "https://www.mercadolivre.com.br/bone-de-beisebol-ajustavel-unissex-com-aplique-decorativo-de-ncora/up/MLBU6018547712",
+      "current_price": 29.89,
+      "original_price": 54.76,
+      "discount": 45.4,
+      "difference": 24.87,
       "criteria": [
         "45.4% OFF"
       ],
       "badge": "🟡 ML | ÚLTIMAS 9",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_986619-CBT119228546668_112026-AB.webp",
-      "category": "[SLIPPERS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB5579189327",
-      "title": "Blusa Camiseta Manga Curta Canelada C/ Botão Casual Versátil Marrom Canelado G (42-46)",
-      "link": "https://www.mercadolivre.com.br/blusa-camiseta-manga-curta-canelada-c-botao-casual-versatil/up/MLBU5967116630",
-      "current_price": 28.69,
-      "original_price": 54.9,
-      "discount": 47.7,
-      "difference": 26.21,
-      "criteria": [
-        "47.7% OFF"
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 4",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_764760-MLB121847053309_112026-AB.webp",
-      "category": "👕 Moda & Acessórios",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB7798769900",
-      "title": "Boné Confortável Dry Fit Corrida Sol Secagem Rápida Academia Branco Único Liso",
-      "link": "https://www.mercadolivre.com.br/bone-confortavel-dry-fit-corrida-sol-secagem-rapida-academia/up/MLBU5458102463",
-      "current_price": 33.19,
-      "original_price": 59,
-      "discount": 43.7,
-      "difference": 25.81,
-      "criteria": [
-        "43.7% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_973565-MLB117612845232_102026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_821814-CBT122161323469_112026-AB.webp",
       "category": "[HATS_AND_CAPS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB5283255035",
-      "title": "Desumidificador Evita Mofo Senamax Guarda Roupa Pote 130g Lavanda Desumidificador",
-      "link": "https://www.mercadolivre.com.br/desumidificador-evita-mofo-senamax-guarda-roupa-pote-130g/up/MLBU5291425170",
+      "asin": "MLB8020839334",
+      "title": "Ventilador Portátil Recarregável De Mão Com Luz Branco",
+      "link": "https://www.mercadolivre.com.br/ventilador-portatil-recarregavel-de-mao-com-luz/up/MLBU5918883517",
+      "current_price": 29.08,
+      "original_price": 53.26,
+      "discount": 45.4,
+      "difference": 24.18,
+      "criteria": [
+        "45.4% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 9",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_900052-CBT120137791090_112026-AB.webp",
+      "category": "❄️ Eletrodomésticos & Casa",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB5283234631",
+      "title": "Desumidificador Evita Mofo Senamax Guarda Roupa Pote 130g Citrus Desumidificador",
+      "link": "https://www.mercadolivre.com.br/desumidificador-evita-mofo-senamax-guarda-roupa-pote-130g/up/MLBU5252945683",
       "current_price": 18.89,
       "original_price": 39.99,
       "discount": 52.8,
@@ -60773,82 +61256,118 @@
         "52.8% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_617358-MLB116626808202_092026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_839774-MLB116626809184_092026-AB.webp",
       "category": "[ELECTRIC_DEHUMIDIFIERS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
-      "asin": "MLB5283255037",
-      "title": "Desumidificador Evita Mofo Senamax Guarda Roupa Pote 130g Cereja E Avelã Desumidificador",
-      "link": "https://www.mercadolivre.com.br/desumidificador-evita-mofo-senamax-guarda-roupa-pote-130g/up/MLBU5291425172",
-      "current_price": 18.99,
-      "original_price": 39.99,
-      "discount": 52.5,
-      "difference": 21.0,
-      "criteria": [
-        "52.5% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_615879-MLB118140007185_092026-AB.webp",
-      "category": "[ELECTRIC_DEHUMIDIFIERS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB7963490066",
-      "title": "Mini Ventilador Turb Portatil Mesa Fácil Transportarar Livre Cinza-escuro",
-      "link": "https://www.mercadolivre.com.br/mini-ventilador-turb-portatil-mesa-facil-transportarar-livre/up/MLBU5804241177",
-      "current_price": 25.75,
-      "original_price": 44.4,
-      "discount": 42.0,
-      "difference": 18.65,
-      "criteria": [
-        "42.0% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_636024-MLB120981705634_112026-AB.webp",
-      "category": "❄️ Eletrodomésticos & Casa",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB8059411848",
-      "title": "Boné Trucker Liso Com Tela Respirável Aba Curva Adulto Unissex Cáqui One Size Lisa",
-      "link": "https://www.mercadolivre.com.br/bone-trucker-liso-com-tela-respiravel-aba-curva-adulto-unissex/up/MLBU6007411153",
-      "current_price": 20.48,
-      "original_price": 37.56,
-      "discount": 45.5,
-      "difference": 17.08,
-      "criteria": [
-        "45.5% OFF"
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 5",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_980745-CBT122478047369_112026-AB.webp",
-      "category": "[HATS_AND_CAPS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
-      "is_new": true
-    },
-    {
-      "asin": "MLB5616835649",
-      "title": "Boné Baseball Unissex Bordado Los Angeles Vintage Aba Curva Lavado Branco One Size Lisa",
-      "link": "https://www.mercadolivre.com.br/bone-baseball-unissex-bordado-los-angeles-vintage-aba-curva-lavado/up/MLBU6008326059",
-      "current_price": 19.73,
-      "original_price": 36.24,
+      "asin": "MLB7038315932",
+      "title": "Essência Aromatizador Difusor Umidificador Ar Ambiente Kit 3 Bamboo Na",
+      "link": "https://www.mercadolivre.com.br/essencia-aromatizador-difusor-umidificador-ar-ambiente-kit-3/up/MLBU4166426662",
+      "current_price": 24.99,
+      "original_price": 45.9,
       "discount": 45.6,
-      "difference": 16.51,
+      "difference": 20.91,
       "criteria": [
         "45.6% OFF"
       ],
       "badge": "🟡 ML | ÚLTIMAS 5",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_947242-CBT122484409021_112026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_843835-MLB113768621321_062026-AB.webp",
+      "category": "[ELECTRIC_OIL_DIFFUSERS_HUMIDIFIERS_AND_VAPORIZERS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB7985931938",
+      "title": "Pantufa Lisa Feminina Chinelo De Quarto Macia Roxo 37.38 Br",
+      "link": "https://www.mercadolivre.com.br/pantufa-lisa-feminina-chinelo-de-quarto-macia/up/MLBU5900015074",
+      "current_price": 29.19,
+      "original_price": 49.9,
+      "discount": 41.5,
+      "difference": 20.71,
+      "criteria": [
+        "41.5% OFF"
+      ],
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_876631-MLB119670025792_112026-AB.webp",
+      "category": "[SLIPPERS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB5616614293",
+      "title": "Boné Unissex Bordado Letra W Ajustável Algodão Casual Verde One Size Lisa",
+      "link": "https://www.mercadolivre.com.br/bone-unissex-bordado-letra-w-ajustavel-algodao-casual/up/MLBU6007822823",
+      "current_price": 22.79,
+      "original_price": 41.83,
+      "discount": 45.5,
+      "difference": 19.04,
+      "criteria": [
+        "45.5% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 5",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_976395-CBT122481426605_112026-AB.webp",
       "category": "[HATS_AND_CAPS]",
-      "last_seen": 1797537372.165999,
-      "discovery_ts": 1797537372.165999,
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB6822170144",
+      "title": "Boné Aba Reta Com Letra R Bordada Urbano Preto Free Letter",
+      "link": "https://www.mercadolivre.com.br/bone-aba-reta-com-letra-r-bordada-urbano/up/MLBU3994277108",
+      "current_price": 22.62,
+      "original_price": 41.49,
+      "discount": 45.5,
+      "difference": 18.87,
+      "criteria": [
+        "45.5% OFF"
+      ],
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_985931-CBT112043461345_052026-AB.webp",
+      "category": "[HATS_AND_CAPS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB8059687858",
+      "title": "Boné Liso Aba Curva Ajustável Unissex Casual Streetwear Prateado One Size Lisa",
+      "link": "https://www.mercadolivre.com.br/bone-liso-aba-curva-ajustavel-unissex-casual-streetwear/up/MLBU6007944557",
+      "current_price": 19.96,
+      "original_price": 36.7,
+      "discount": 45.6,
+      "difference": 16.74,
+      "criteria": [
+        "45.6% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 5",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_995738-CBT120698164904_112026-AB.webp",
+      "category": "[HATS_AND_CAPS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
+      "is_new": true
+    },
+    {
+      "asin": "MLB4991814217",
+      "title": "Óculos De Sol Metal Uv400 Lentes Policarbonato Golden Grey",
+      "link": "https://www.mercadolivre.com.br/oculos-de-sol-metal-uv400-lentes-policarbonato/up/MLBU4586962866",
+      "current_price": 18.64,
+      "original_price": 34.16,
+      "discount": 45.4,
+      "difference": 15.52,
+      "criteria": [
+        "45.4% OFF"
+      ],
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_944410-CBT115576200273_082026-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797549559.903462,
       "is_new": true
     },
     {
@@ -60885,27 +61404,8 @@
       "badge": "43% off",
       "image": "https://images-na.ssl-images-amazon.com/images/I/412RWxKFt8L._AC_UL210_SR210,210_.jpg",
       "category": "💻 Eletrônicos & Informática",
-      "last_seen": 1797537372.165999,
+      "last_seen": 1797549559.903462,
       "discovery_ts": 1790899771.741747,
-      "is_new": false
-    },
-    {
-      "asin": "B0D4NRBBMR",
-      "title": "Samsung Galaxy Book4 Intel® Core™ i5-1335U, Windows 11 Home, 8GB, 512GB SSD, Iris Xe, 15.6'' Full HD LED, 1.55kg*.",
-      "link": "https://www.amazon.com.br/Notebook-Samsung-Galaxy-Book4-NP750XGJ-KG3BR/dp/B0D4NRBBMR",
-      "current_price": 3429.9,
-      "original_price": 5799.0,
-      "discount": 40.9,
-      "difference": 2369.1,
-      "criteria": [
-        "40.9% OFF",
-        "R$ 2369.1 desc."
-      ],
-      "badge": "40% off",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/71qOQOgOZUL._AC_UL210_SR210,210_.jpg",
-      "category": "💻 Eletrônicos & Informática",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1784417123.48503,
       "is_new": false
     },
     {
@@ -60922,7 +61422,7 @@
       "badge": "28% off",
       "image": "https://images-na.ssl-images-amazon.com/images/I/81AO1wauwEL._AC_UL210_SR210,210_.jpg",
       "category": "💻 Eletrônicos & Informática",
-      "last_seen": 1797521606.223818,
+      "last_seen": 1797549559.903462,
       "discovery_ts": 1797497712.393255,
       "is_new": false
     },
@@ -60940,7 +61440,7 @@
       "badge": "36% off",
       "image": "https://images-na.ssl-images-amazon.com/images/I/416MG51rNgL._AC_UL210_SR210,210_.jpg",
       "category": "💻 Eletrônicos & Informática",
-      "last_seen": 1797537372.165999,
+      "last_seen": 1797549559.903462,
       "discovery_ts": 1791854613.922112,
       "is_new": false
     },
@@ -60976,45 +61476,8 @@
       "badge": "22% off",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41OcUUYkgbL._AC_UL210_SR210,210_.jpg",
       "category": "💻 Eletrônicos & Informática",
-      "last_seen": 1797537372.165999,
+      "last_seen": 1797549559.903462,
       "discovery_ts": 1785319165.213328,
-      "is_new": false
-    },
-    {
-      "asin": "MLB6033954230",
-      "title": "Jipe Elétrico Infantil Bang Toys 12V Vermelho Controle Remoto 3 a 5 Anos",
-      "link": "https://www.mercadolivre.com.br/jipe-eletrico-infantil-bang-toys-12v-vermelho-controle-remoto-3-a-5-anos/p/MLB63047602",
-      "current_price": 711.9,
-      "original_price": 2258.98,
-      "discount": 68.5,
-      "difference": 1547.08,
-      "criteria": [
-        "68.5% OFF",
-        "R$ 1547.08 desc."
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 10",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_630254-MLA111202341546_052026-AB.webp",
-      "category": "[POWERED_RIDE_ON_TOYS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "B0B3PJXDMN",
-      "title": "Geladeira Electrolux Multidoor Efficient Com Autosense e Inverter 590L Black Inox Look (IM8B) 220V",
-      "link": "https://www.amazon.com.br/Geladeira-Electrolux-Multidoor-Efficient-Autosense/dp/B0B3PJXDMN",
-      "current_price": 6199.0,
-      "original_price": 7577.89,
-      "discount": 18.2,
-      "difference": 1378.89,
-      "criteria": [
-        "R$ 1378.89 desc."
-      ],
-      "badge": "18% off",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/41MDzDW2ToL._AC_UL210_SR210,210_.jpg",
-      "category": "❄️ Eletrodomésticos & Casa",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1790820251.380572,
       "is_new": false
     },
     {
@@ -61036,62 +61499,6 @@
       "is_new": false
     },
     {
-      "asin": "MLB5225944105",
-      "title": "Moto Infantil Eletrica 12v Grande Rodas Treinamento Luz Led Azul",
-      "link": "https://www.mercadolivre.com.br/moto-infantil-eletrica-12v-grande-rodas-treinamento-luz-led-azul/p/MLB79255927",
-      "current_price": 609.9,
-      "original_price": 1896.55,
-      "discount": 67.8,
-      "difference": 1286.65,
-      "criteria": [
-        "67.8% OFF",
-        "R$ 1286.65 desc."
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 9",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_827899-MLA117570889109_092026-AB.webp",
-      "category": "[POWERED_RIDE_ON_TOYS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB7397477848",
-      "title": "Ar Condicionado Hw Electrolux Maxcomfort Inverter 18k F 220v Branco 220v",
-      "link": "https://www.mercadolivre.com.br/ar-condicionado-hw-electrolux-maxcomfort-inverter-18k-f-220v/up/MLBU4708798820",
-      "current_price": 2719.99,
-      "original_price": 3999,
-      "discount": 32.0,
-      "difference": 1279.01,
-      "criteria": [
-        "R$ 1279.01 desc."
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 5",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_611616-MLB116031947525_082026-AB.webp",
-      "category": "[AIR_CONDITIONERS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB3929171005",
-      "title": "Cama Box E Colchão Airtech Springpocket Molas  Queen Ortobom",
-      "link": "https://produto.mercadolivre.com.br/MLB-3929171005-cama-box-e-colcho-airtech-springpocket-molas-queen-ortobom-_JM",
-      "current_price": 1399,
-      "original_price": 2666.01,
-      "discount": 47.5,
-      "difference": 1267.01,
-      "criteria": [
-        "47.5% OFF",
-        "R$ 1267.01 desc."
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_603193-MLB81009919264_122024-AB.webp",
-      "category": "[BOX_SPRING_AND_MATTRESS_KITS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1795062504.497445,
-      "is_new": false
-    },
-    {
       "asin": "B0GTRWMZWZ",
       "title": "Apple iPhone 17e de 256 GB — Preto",
       "link": "https://www.amazon.com.br/Apple-iPhone-17e-256-GB/dp/B0GTRWMZWZ",
@@ -61105,7 +61512,7 @@
       "badge": "20% off",
       "image": "https://images-na.ssl-images-amazon.com/images/I/41aApj0ACOL._AC_UL210_SR210,210_.jpg",
       "category": "💻 Eletrônicos & Informática",
-      "last_seen": 1797537372.165999,
+      "last_seen": 1797549559.903462,
       "discovery_ts": 1786338424.792042,
       "is_new": false
     },
@@ -61129,41 +61536,39 @@
       "is_new": false
     },
     {
-      "asin": "MLB5483580109",
-      "title": "Utv Elétrico Infantil Dust 6v Carrinho Off Road 4 Rodas Luz Laranja",
-      "link": "https://www.mercadolivre.com.br/utv-eletrico-infantil-dust-6v-carrinho-off-road-4-rodas-luz/up/MLBU5695020959",
-      "current_price": 474.9,
-      "original_price": 1457.4,
-      "discount": 67.4,
-      "difference": 982.5,
+      "asin": "MLB6868085052",
+      "title": "Cozinha Modulada Completa Suspensa 301,5cm Milano Multimóveis MP2413",
+      "link": "https://www.mercadolivre.com.br/cozinha-modulada-completa-suspensa-3015cm-milano-multimoveis-mp2413/p/MLB70568752",
+      "current_price": 1799.99,
+      "original_price": 2855.99,
+      "discount": 37.0,
+      "difference": 1056.0,
       "criteria": [
-        "67.4% OFF",
-        "R$ 982.5 desc."
+        "R$ 1056.0 desc."
       ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_984923-MLB120433729351_102026-AB.webp",
-      "category": "[POWERED_RIDE_ON_TOYS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "badge": "🟡 ML | ÚLTIMAS 3",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_748372-MLA112498842263_052026-AB.webp",
+      "category": "[KITCHEN_CABINETS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB7868932816",
-      "title": "Liquidificador Blender 2l Abafador Tblend Shield Temperare 220v",
-      "link": "https://www.mercadolivre.com.br/liquidificador-blender-2l-abafador-tblend-shield-temperare/up/MLBU5662319488",
-      "current_price": 1280.47,
-      "original_price": 2246.44,
-      "discount": 43.0,
-      "difference": 965.97,
+      "asin": "MLB5452611195",
+      "title": "Ar Condicionado Inverter 9000 Btus Wifi Frio Vertys + Kit 3m Branco 220v",
+      "link": "https://www.mercadolivre.com.br/ar-condicionado-inverter-9000-btus-wifi-frio-vertys-kit-3m/up/MLBU5675457592",
+      "current_price": 2469.99,
+      "original_price": 3490.68,
+      "discount": 29.2,
+      "difference": 1020.69,
       "criteria": [
-        "43.0% OFF",
-        "R$ 965.97 desc."
+        "R$ 1020.69 desc."
       ],
-      "badge": "🟡 ML | ÚLTIMAS 9",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_886743-MLB119889928840_112026-AB.webp",
-      "category": "[BLENDERS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_802344-MLB120068432667_102026-AB.webp",
+      "category": "[AIR_CONDITIONERS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1795942369.580801,
       "is_new": false
     },
     {
@@ -61181,27 +61586,8 @@
       "badge": "51% off",
       "image": "https://images-na.ssl-images-amazon.com/images/I/61VhNgOsi8L._AC_UL210_SR210,210_.jpg",
       "category": "[MINIATURE_TOY_BUILDING]",
-      "last_seen": 1797537372.165999,
+      "last_seen": 1797549559.903462,
       "discovery_ts": 1790241708.977617,
-      "is_new": false
-    },
-    {
-      "asin": "MLB5647398793",
-      "title": "Carro Eletrico Infantil Controle Remoto Esportivo Led Usb 6v Vermelho",
-      "link": "https://www.mercadolivre.com.br/carro-eletrico-infantil-controle-remoto-esportivo-led-usb-6v-vermelho/p/MLB80161110",
-      "current_price": 439.9,
-      "original_price": 1299,
-      "discount": 66.1,
-      "difference": 859.1,
-      "criteria": [
-        "66.1% OFF",
-        "R$ 859.1 desc."
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_911637-MLA117051415412_102026-AB.webp",
-      "category": "[POWERED_RIDE_ON_TOYS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
       "is_new": false
     },
     {
@@ -61218,7 +61604,7 @@
       "badge": "31% off",
       "image": "https://images-na.ssl-images-amazon.com/images/I/61JwTVae3+L._AC_UL210_SR210,210_.jpg",
       "category": "[VIDEO_GAME_CONSOLE]",
-      "last_seen": 1797537372.165999,
+      "last_seen": 1797549559.903462,
       "discovery_ts": 1790869371.225401,
       "is_new": false
     },
@@ -61236,7 +61622,7 @@
       "badge": "34% off",
       "image": "https://images-na.ssl-images-amazon.com/images/I/61lYD7lLDXL._AC_UL210_SR210,210_.jpg",
       "category": "[DIGITAL_DEVICE_3]",
-      "last_seen": 1797537372.165999,
+      "last_seen": 1797549559.903462,
       "discovery_ts": 1797432923.184097,
       "is_new": false
     },
@@ -61254,62 +61640,8 @@
       "badge": "16% off",
       "image": "https://images-na.ssl-images-amazon.com/images/I/611mGqPYHAL._AC_UL210_SR210,210_.jpg",
       "category": "[CONSOLE_VIDEO_GAMES]",
-      "last_seen": 1797537372.165999,
+      "last_seen": 1797549559.903462,
       "discovery_ts": 1797245691.402521,
-      "is_new": false
-    },
-    {
-      "asin": "MLB3285464945",
-      "title": "Climatizador E Purificador Ar Frio Portátil Turbo Silencioso",
-      "link": "https://produto.mercadolivre.com.br/MLB-3285464945-climatizador-e-purificador-ar-frio-portatil-turbo-silencioso-_JM",
-      "current_price": 1369.99,
-      "original_price": 2100,
-      "discount": 34.8,
-      "difference": 730.01,
-      "criteria": [
-        "R$ 730.01 desc."
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 10",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_824127-MLB119565568897_102026-AB.webp",
-      "category": "[PORTABLE_EVAPORATIVE_AIR_COOLERS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797322286.687353,
-      "is_new": false
-    },
-    {
-      "asin": "MLB6076033872",
-      "title": "Carrinho De Ferramentas Fechados Mecânico Oficina 7 Gavetas Azul",
-      "link": "https://www.mercadolivre.com.br/carrinho-de-ferramentas-fechados-mecanico-oficina-7-gavetas/up/MLBU3685645242",
-      "current_price": 1829.99,
-      "original_price": 2554.44,
-      "discount": 28.4,
-      "difference": 724.45,
-      "criteria": [
-        "R$ 724.45 desc."
-      ],
-      "badge": "🟡 ML | ÚLTIMA!",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_737356-MLB116050207284_092026-AB.webp",
-      "category": "[TOOL_CABINETS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1785814979.82702,
-      "is_new": false
-    },
-    {
-      "asin": "MLB7110459542",
-      "title": "Ar-condicionado Split Hw Philco Pac24fi 24.000 R-32 Fr Cor Branco",
-      "link": "https://www.mercadolivre.com.br/ar-condicionado-split-hw-philco-pac24fi-24000-r-32-fr-cor-branco/p/MLB46138438",
-      "current_price": 2779.99,
-      "original_price": 3499,
-      "discount": 20.5,
-      "difference": 719.01,
-      "criteria": [
-        "R$ 719.01 desc."
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_740016-MLA99964676853_112025-AB.webp",
-      "category": "[AIR_CONDITIONERS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
       "is_new": false
     },
     {
@@ -61326,7 +61658,7 @@
       "badge": "15% off",
       "image": "https://images-na.ssl-images-amazon.com/images/I/51LAU1+ACrL._AC_UL210_SR210,210_.jpg",
       "category": "💻 Eletrônicos & Informática",
-      "last_seen": 1797537372.165999,
+      "last_seen": 1797549559.903462,
       "discovery_ts": 1786332587.274524,
       "is_new": false
     },
@@ -61344,194 +61676,138 @@
       "badge": "30% off",
       "image": "https://images-na.ssl-images-amazon.com/images/I/61zaf8R7S7L._AC_UL210_SR210,210_.jpg",
       "category": "[CONSOLE_VIDEO_GAMES]",
-      "last_seen": 1797537372.165999,
+      "last_seen": 1797549559.903462,
       "discovery_ts": 1786462932.947145,
       "is_new": false
     },
     {
-      "asin": "B0DYC2GV1Z",
-      "title": "Amazon Echo Show 8 (Geração mais recente) - Com novo design, tela vibrante HD de 8,7\", áudio espacial e Alexa, Cor Grafite, com Acesso Antecipado à Alexa+",
-      "link": "https://www.amazon.com.br/Novo-Echo-Show-11-Preto/dp/B0DYC2GV1Z",
-      "current_price": 1349.0,
-      "original_price": 1999.0,
-      "discount": 32.5,
-      "difference": 650.0,
+      "asin": "MLB5265122055",
+      "title": "Bicicleta Ergométrica Spinning Profissional Liftness Academia Sport 120 Kg Preto Premium Bike academia para Cardio e Musculação com base",
+      "link": "https://www.mercadolivre.com.br/bicicleta-ergometrica-spinning-profissional-liftness-academia-sport-120-kg-preto-premium-bike-academia-para-cardio-e-musculacao-com-base/p/MLB70516829",
+      "current_price": 455.51,
+      "original_price": 1111,
+      "discount": 59.0,
+      "difference": 655.49,
       "criteria": [
-        "R$ 650.0 desc."
-      ],
-      "badge": "32% off",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/61HAcKycmFL._AC_UL210_SR210,210_.jpg",
-      "category": "[DIGITAL_DEVICE_3]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1787581321.546809,
-      "is_new": false
-    },
-    {
-      "asin": "MLB5575709121",
-      "title": "Berço Portátil Moisés Ajustável Com Balanço E Fraldário Lua Creme",
-      "link": "https://www.mercadolivre.com.br/berco-portatil-moises-ajustavel-com-balanco-e-fraldario/up/MLBU5902572081",
-      "current_price": 522,
-      "original_price": 1158.6,
-      "discount": 54.9,
-      "difference": 636.6,
-      "criteria": [
-        "54.9% OFF",
-        "R$ 636.6 desc."
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 4",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_825052-MLB121815488861_112026-AB.webp",
-      "category": "[BABY_BASSINETS_MOSES_BASKETS_AND_MINI_CRIBS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "B0D9YQNT3Y",
-      "title": "Samsung Lavadora de Roupas Digital Inverter Porta Black WW11T Branca 11kg 127V",
-      "link": "https://www.amazon.com.br/Samsung-Lavadora-Digital-Inverter-WW11T/dp/B0D9YQNT3Y",
-      "current_price": 2944.05,
-      "original_price": 3577.89,
-      "discount": 17.7,
-      "difference": 633.84,
-      "criteria": [
-        "R$ 633.84 desc."
-      ],
-      "badge": "Oferta Amazon",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/51Hw5cBatiL._AC_UL210_SR210,210_.jpg",
-      "category": "[WASHER]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1784473933.589445,
-      "is_new": false
-    },
-    {
-      "asin": "MLB5126976323",
-      "title": "Jipe Infantil Eletrico 12v Controle Remoto Luz Led Cinto Azul",
-      "link": "https://www.mercadolivre.com.br/jipe-infantil-eletrico-12v-controle-remoto-luz-led-cinto/up/MLBU4938394406",
-      "current_price": 575.9,
-      "original_price": 1196.8,
-      "discount": 51.9,
-      "difference": 620.9,
-      "criteria": [
-        "51.9% OFF",
-        "R$ 620.9 desc."
+        "59.0% OFF",
+        "R$ 655.49 desc."
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_912527-MLB116673220217_082026-AB.webp",
-      "category": "[POWERED_RIDE_ON_TOYS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_711340-MLA112452944165_052026-AB.webp",
+      "category": "[STATIONARY_BICYCLES]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB7468381046",
-      "title": "Climatizador Portatil Evaporativo Digital 25 Litros Azul Azul 127v",
-      "link": "https://www.mercadolivre.com.br/climatizador-portatil-evaporativo-digital-25-litros-azul/up/MLBU4876497878",
-      "current_price": 939.99,
-      "original_price": 1500,
-      "discount": 37.3,
-      "difference": 560.01,
+      "asin": "B0DFY6JWWZ",
+      "title": "Câmera de Ação GoPro HERO13 Black, 5.3K60, 27MP, HyperSmooth 6.0, GPS, Wi-Fi 6, à Prova d'água 10m com Kit de Acessórios",
+      "link": "https://www.amazon.com.br/GoPro-HERO13-Black-Bundle-HyperSmooth/dp/B0DFY6JWWZ",
+      "current_price": 2999.0,
+      "original_price": 3599.0,
+      "discount": 16.7,
+      "difference": 600.0,
       "criteria": [
-        "R$ 560.01 desc."
+        "R$ 600.0 desc."
+      ],
+      "badge": "16% off",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/81Vs1awEv+L._AC_UL210_SR210,210_.jpg",
+      "category": "[CAMCORDER]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1785515180.635022,
+      "is_new": false
+    },
+    {
+      "asin": "B0GN9QR7JJ",
+      "title": "Monitor Gamer OLED LG UltraGear 27GX704A, 27 polegadas, 240Hz | QHD 2560x1440, 0,03ms, HDR True Black 400, G-SYNC, FreeSync Premium Pro",
+      "link": "https://www.amazon.com.br/LG-UltraGearTM-27GX704A-B-FreeSync-AdaptiveSync/dp/B0GN9QR7JJ",
+      "current_price": 3484.0,
+      "original_price": 3999.0,
+      "discount": 12.9,
+      "difference": 515.0,
+      "criteria": [
+        "R$ 515.0 desc."
+      ],
+      "badge": "12% off",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/61Pyx+-XV5L._AC_UL210_SR210,210_.jpg",
+      "category": "[MONITOR]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797392750.168923,
+      "is_new": false
+    },
+    {
+      "asin": "MLB4847114269",
+      "title": "Óculos De Sol Rb4165 Justin Classic Marrom Degradê Uv400 Marrom Dourado Marrom Degrade Quadrado",
+      "link": "https://www.mercadolivre.com.br/oculos-de-sol-rb4165-justin-classic-marrom-degrade-uv400/up/MLBU4223372862",
+      "current_price": 279.99,
+      "original_price": 729,
+      "discount": 61.6,
+      "difference": 449.01,
+      "criteria": [
+        "61.6% OFF",
+        "R$ 449.01 desc."
       ],
       "badge": "🟡 ML | ÚLTIMAS 5",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_916421-MLB116487376253_082026-AB.webp",
-      "category": "[PORTABLE_EVAPORATIVE_AIR_COOLERS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB7693339514",
-      "title": "Relógio Casio G-Shock GD0101DR Masculino, Digital, com Alarme e Bateria de 10 Anos",
-      "link": "https://www.mercadolivre.com.br/relogio-casio-g-shock-gd0101dr-masculino-digital-com-alarme-e-bateria-de-10-anos/p/MLB41811896",
-      "current_price": 413,
-      "original_price": 899,
-      "discount": 54.1,
-      "difference": 486,
-      "criteria": [
-        "54.1% OFF",
-        "R$ 486 desc."
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 5",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_675156-MLA116837776614_092026-AB.webp",
-      "category": "[WRISTWATCHES]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB6918716316",
-      "title": "Ventilador De Teto Antuvi Retráteis 42 C/5 Luz,4 Pás,nívela 1.067 M Branco 127/220v 4",
-      "link": "https://www.mercadolivre.com.br/ventilador-de-teto-antuvi-retrateis-42-c5-luz4-pasnivela/up/MLBU4067473124",
-      "current_price": 318.99,
-      "original_price": 799,
-      "discount": 60.1,
-      "difference": 480.01,
-      "criteria": [
-        "60.1% OFF",
-        "R$ 480.01 desc."
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_926564-MLB118941357605_102026-AB.webp",
-      "category": "[FANS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB7460185826",
-      "title": "Óculos De Sol Rb4165 Justin Acetato Marrom 55mm Clássico Marrom Marrom Degradê Justin Clássic",
-      "link": "https://www.mercadolivre.com.br/oculos-de-sol-rb4165-justin-acetato-marrom-55mm-classico/up/MLBU4825947445",
-      "current_price": 258.89,
-      "original_price": 699,
-      "discount": 63.0,
-      "difference": 440.11,
-      "criteria": [
-        "63.0% OFF",
-        "R$ 440.11 desc."
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 5",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_611175-MLA116442786777_082026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_693154-MLB112917517162_072026-AB.webp",
       "category": "👕 Moda & Acessórios",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1796936378.369576,
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB4368423571",
-      "title": "Climatizador Ventilador Piso 150lt 70cm Floripa Goar 220v Nf",
-      "link": "https://www.mercadolivre.com.br/climatizador-ventilador-piso-150lt-70cm-floripa-goar-220v-nf/up/MLBU3684730276",
-      "current_price": 3223.71,
-      "original_price": 3582.28,
-      "discount": 10.0,
-      "difference": 358.57,
+      "asin": "MLB7460364650",
+      "title": "Óculos De Sol Rb3548 Hexagonal Square Metal Uv400 Diversas Preto Dourado Preto / Dourado Retangular 54mm",
+      "link": "https://www.mercadolivre.com.br/oculos-de-sol-rb3548-hexagonal-square-metal-uv400-diversas/up/MLBU4856786186",
+      "current_price": 257,
+      "original_price": 699.99,
+      "discount": 63.3,
+      "difference": 442.99,
       "criteria": [
-        "R$ 358.57 desc."
+        "63.3% OFF",
+        "R$ 442.99 desc."
       ],
-      "badge": "🟡 ML | ÚLTIMAS 5",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_613522-MLB101545653161_122025-AB.webp",
-      "category": "[PORTABLE_EVAPORATIVE_AIR_COOLERS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "badge": "🟡 ML | ÚLTIMAS 3",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_863424-MLB115055015970_082026-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB7850916730",
-      "title": "Câmera Pequena Relógio De Parede Em Formato De Câmera Preto",
-      "link": "https://www.mercadolivre.com.br/camera-pequena-relogio-de-parede-em-formato-de-camera/up/MLBU5619350086",
-      "current_price": 269.99,
-      "original_price": 600,
-      "discount": 55.0,
-      "difference": 330.01,
+      "asin": "B0DKLQT9XR",
+      "title": "Amazon Echo Dot Max (Geração mais recente), smart speaker com Alexa, som envolvente e hub de casa inteligente integrado, ideal para sua sala de estar, Cor Grafite, com Acesso Antecipado à Alexa+",
+      "link": "https://www.amazon.com.br/Novo-Echo-Dot-Max-Preto/dp/B0DKLQT9XR",
+      "current_price": 639.0,
+      "original_price": 999.0,
+      "discount": 36.0,
+      "difference": 360.0,
       "criteria": [
-        "55.0% OFF",
-        "R$ 330.01 desc."
+        "R$ 360.0 desc."
       ],
-      "badge": "🟡 ML | ÚLTIMAS 5",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_765928-MLB118194209142_102026-AB.webp",
-      "category": "[SURVEILLANCE_CAMERAS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "badge": "36% off",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/71HgfqBVvIL._AC_UL210_SR210,210_.jpg",
+      "category": "[DIGITAL_DEVICE_3]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797537372.16599,
+      "is_new": false
+    },
+    {
+      "asin": "MLB7970549518",
+      "title": "Ventilador De Teto 36\" Antuvi Silencioso 3 Pás Com Luz Led E Controle Remoto, 6 Níveis Velocidades Bivolt, 1H-2H Função Temporizador Apoio Rotação Direta/Reversa, Para Sala ou Quarto Branco",
+      "link": "https://www.mercadolivre.com.br/ventilador-de-teto-36-antuvi-silencioso-3-pas-com-luz-led-e-controle-remoto-6-niveis-velocidades-bivolt-1h-2h-funcao-temporizador-apoio-rotacao-diretareversa-para-sala-ou-quarto-branco/p/MLB81806448",
+      "current_price": 218.99,
+      "original_price": 559.98,
+      "discount": 60.9,
+      "difference": 340.99,
+      "criteria": [
+        "60.9% OFF",
+        "R$ 340.99 desc."
+      ],
+      "badge": "🟡 ML | 14% VENDIDOS",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_730462-MLB119983842942_112026-AB.webp",
+      "category": "[FANS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
@@ -61548,101 +61824,63 @@
       "badge": "22% off",
       "image": "https://images-na.ssl-images-amazon.com/images/I/61dsEJl7yNL._AC_UL210_SR210,210_.jpg",
       "category": "🎮 Games & Lazer",
-      "last_seen": 1797537372.165999,
+      "last_seen": 1797549559.903462,
       "discovery_ts": 1796391534.976004,
       "is_new": false
     },
     {
-      "asin": "MLB7968066942",
-      "title": "Kit Mochila De Rodinha Feminina Escolar Infantil Reforçada Cor Rosa/unicórnio",
-      "link": "https://www.mercadolivre.com.br/kit-mochila-de-rodinha-feminina-escolar-infantil-reforcada-cor-rosaunicornio/p/MLB69889185",
-      "current_price": 317,
-      "original_price": 629.99,
-      "discount": 49.7,
-      "difference": 312.99,
+      "asin": "MLB7400505216",
+      "title": "Lampada Led Ventilador De Teto Silencioso Retratil 106cm com Controle Remoto, Branco",
+      "link": "https://www.mercadolivre.com.br/lampada-led-ventilador-de-teto-silencioso-retratil-106cm-com-controle-remoto-branco/p/MLB77155911",
+      "current_price": 389.99,
+      "original_price": 699.99,
+      "discount": 44.3,
+      "difference": 310.0,
       "criteria": [
-        "49.7% OFF",
-        "R$ 312.99 desc."
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 5",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_809094-MLA110860445772_052026-AB.webp",
-      "category": "[SCHOOL_BACKPACKS_KITS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB8057504308",
-      "title": "Poltrona Cerp Retrátil Reclinável 1 Lugar Com Porta-copos Marrom",
-      "link": "https://www.mercadolivre.com.br/poltrona-cerp-retratil-reclinavel-1-lugar-com-porta-copos/up/MLBU6003428309",
-      "current_price": 1087.99,
-      "original_price": 1399,
-      "discount": 22.2,
-      "difference": 311.01,
-      "criteria": [
-        "R$ 311.01 desc."
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_663826-MLB120670775516_112026-AB.webp",
-      "category": "[SOFAS_FUTONS_AND_ARMCHAIRS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB5146316393",
-      "title": "Moto Eletrica Infantil 3 Rodas Luz Led Motinha Criança Usb Azul",
-      "link": "https://www.mercadolivre.com.br/moto-eletrica-infantil-3-rodas-luz-led-motinha-crianca-usb/up/MLBU4962674529",
-      "current_price": 235.9,
-      "original_price": 541.69,
-      "discount": 56.5,
-      "difference": 305.79,
-      "criteria": [
-        "56.5% OFF",
-        "R$ 305.79 desc."
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_681231-MLB116823881715_082026-AB.webp",
-      "category": "[POWERED_RIDE_ON_TOYS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB5146316391",
-      "title": "Moto Eletrica Infantil 3 Rodas Luz Led Motinha Criança Usb Vermelho",
-      "link": "https://www.mercadolivre.com.br/moto-eletrica-infantil-3-rodas-luz-led-motinha-crianca-usb/up/MLBU4994794742",
-      "current_price": 235.9,
-      "original_price": 541.69,
-      "discount": 56.5,
-      "difference": 305.79,
-      "criteria": [
-        "56.5% OFF",
-        "R$ 305.79 desc."
+        "44.3% OFF",
+        "R$ 310.0 desc."
       ],
       "badge": "🟡 ML | ÚLTIMAS 10",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_905851-MLB115396962364_082026-AB.webp",
-      "category": "[POWERED_RIDE_ON_TOYS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_832155-MLA116046528387_082026-AB.webp",
+      "category": "[FANS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB5534926093",
-      "title": "Mesa De Cabeceira Eiffil 25cm Branca 3 Gavetas Mdf Montada Fosco Branco Fosco Branco",
-      "link": "https://www.mercadolivre.com.br/mesa-de-cabeceira-eiffil-25cm-branca-3-gavetas-mdf-montada-fosco-branco/up/MLBU5861750124",
-      "current_price": 320.57,
-      "original_price": 600.9,
-      "discount": 46.7,
-      "difference": 280.33,
+      "asin": "MLB6223007496",
+      "title": "Anel Masculino Lepich Banho De Ouro Plaque Antialergico Rubi",
+      "link": "https://produto.mercadolivre.com.br/MLB-6223007496-anel-masculino-lepich-banho-de-ouro-plaque-antialergico-rubi-_JM",
+      "current_price": 586.99,
+      "original_price": 896.9,
+      "discount": 34.6,
+      "difference": 309.91,
       "criteria": [
-        "46.7% OFF"
+        "R$ 309.91 desc."
       ],
-      "badge": "🟡 ML | ÚLTIMAS 5",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_773048-MLB121140850301_112026-AB.webp",
-      "category": "[NIGHTSTANDS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_757402-MLB110516127789_042026-AB.webp",
+      "category": "[RINGS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB4973608819",
+      "title": "Tênis Com Rodinhas Ph007 Plataforma Unissex Rosa 34 Eu",
+      "link": "https://www.mercadolivre.com.br/tenis-com-rodinhas-ph007-plataforma-unissex/up/MLBU4160970779",
+      "current_price": 348.8,
+      "original_price": 619.18,
+      "discount": 43.7,
+      "difference": 270.38,
+      "criteria": [
+        "43.7% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 2",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_871869-CBT113838986891_062026-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
@@ -61659,8 +61897,44 @@
       "badge": "40% off",
       "image": "https://images-na.ssl-images-amazon.com/images/I/71xoR4A6q-L._AC_UL210_SR210,210_.jpg",
       "category": "[DIGITAL_DEVICE_3]",
-      "last_seen": 1797537372.165999,
+      "last_seen": 1797549559.903462,
       "discovery_ts": 1787575015.430138,
+      "is_new": false
+    },
+    {
+      "asin": "MLB6066279590",
+      "title": "Ventilador Portátil Recarregável Ruomu 21v Mesa Compacto Preto",
+      "link": "https://www.mercadolivre.com.br/ventilador-portatil-recarregavel-ruomu-21v-mesa-compacto/up/MLBU3687312092",
+      "current_price": 159,
+      "original_price": 400,
+      "discount": 60.2,
+      "difference": 241,
+      "criteria": [
+        "60.2% OFF"
+      ],
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_960286-MLB110149793941_042026-AB.webp",
+      "category": "❄️ Eletrodomésticos & Casa",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1795867938.223383,
+      "is_new": false
+    },
+    {
+      "asin": "MLB5323372989",
+      "title": "Ventilador De Coluna Silencioso 100w 5 Pás 3 Velocidades 25 Cm Branco 127v 5",
+      "link": "https://www.mercadolivre.com.br/ventilador-de-coluna-silencioso-100w-5-pas-3-velocidades/up/MLBU5333285179",
+      "current_price": 185.99,
+      "original_price": 419,
+      "discount": 55.6,
+      "difference": 233.01,
+      "criteria": [
+        "55.6% OFF"
+      ],
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_652184-MLB119539016257_102026-AB.webp",
+      "category": "[FANS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
@@ -61682,24 +61956,6 @@
       "is_new": false
     },
     {
-      "asin": "MLB4673393741",
-      "title": "Carro Mini Rc Drift Controle Remoto 1:64 4×4 Com Luzes Led Preto Mini Carro De Corrida Rc",
-      "link": "https://www.mercadolivre.com.br/carro-mini-rc-drift-controle-remoto-164-44-com-luzes-led/up/MLBU3966724926",
-      "current_price": 75.99,
-      "original_price": 300,
-      "discount": 74.7,
-      "difference": 224.01,
-      "criteria": [
-        "74.7% OFF"
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 5",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_753732-MLB113764514972_072026-AB.webp",
-      "category": "[REMOTE_CONTROL_TOY_VEHICLES]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
       "asin": "B0DVK166SV",
       "title": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa, alimentado pela TV, com configuração simples e Acesso Antecipado à Alexa+",
       "link": "https://www.amazon.com.br/Fire-TV-Stick-HD/dp/B0DVK166SV",
@@ -61713,98 +61969,62 @@
       "badge": "43% off",
       "image": "https://images-na.ssl-images-amazon.com/images/I/614YeT6MRAL._AC_UL210_SR210,210_.jpg",
       "category": "[DIGITAL_DEVICE_4]",
-      "last_seen": 1797537372.165999,
+      "last_seen": 1797549559.903462,
       "discovery_ts": 1787575015.430138,
       "is_new": false
     },
     {
-      "asin": "MLB7694083648",
-      "title": "Caminhão De Engolir Dinossauro Transformável Brinquedo 7 Em 1,com 6 Carros,engole Carros Pequenos Caminhão Dinossauro Pista",
-      "link": "https://www.mercadolivre.com.br/caminhao-de-engolir-dinossauro-transformavel-brinquedo-7-em-1com-6-carrosengole-carros-pequenos-caminhao-dinossauro-pista/p/MLB84508150",
-      "current_price": 95.99,
-      "original_price": 300,
-      "discount": 68.0,
-      "difference": 204.01,
+      "asin": "MLB5149747403",
+      "title": "Tênis Puma Bmw Masculino Confortável Esportivo Leve Promoção Bege 40 Br",
+      "link": "https://www.mercadolivre.com.br/tenis-puma-bmw-masculino-confortavel-esportivo-leve-promocao/up/MLBU4970704743",
+      "current_price": 95,
+      "original_price": 299.99,
+      "discount": 68.3,
+      "difference": 204.99,
       "criteria": [
-        "68.0% OFF"
+        "68.3% OFF"
       ],
-      "badge": "🟡 ML | ÚLTIMAS 5",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_880341-MLA120823972870_112026-AB.webp",
-      "category": "[NON_REMOTE_CONTROL_TOY_VEHICLES]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "badge": "🟡 ML | ÚLTIMAS 2",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_768971-MLB116856659721_082026-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB6719991180",
-      "title": "Lynkalat Ventilador Teto 42  Dc Silencioso Led Bivolt Ctrl 1.07 M Preto 127/220v 3",
-      "link": "https://www.mercadolivre.com.br/lynkalat-ventilador-teto-42-dc-silencioso-led-bivolt-ctrl/up/MLBU3949506088",
-      "current_price": 216.99,
-      "original_price": 419,
-      "discount": 48.2,
+      "asin": "MLB5090893803",
+      "title": "Umidificador Duplo Spray 1000ml Led Bateria Recarregável D12 Branco",
+      "link": "https://www.mercadolivre.com.br/umidificador-duplo-spray-1000ml-led-bateria-recarregavel-d12-branco/p/MLB72784906",
+      "current_price": 96.99,
+      "original_price": 299,
+      "discount": 67.6,
       "difference": 202.01,
       "criteria": [
-        "48.2% OFF"
+        "67.6% OFF"
       ],
-      "badge": "🟡 ML | ÚLTIMAS 4",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_835702-MLB114679828673_072026-AB.webp",
-      "category": "[FANS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "badge": "🟡 ML | ÚLTIMAS 7",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_638159-MLA112857972551_062026-AB.webp",
+      "category": "[ELECTRIC_OIL_DIFFUSERS_HUMIDIFIERS_AND_VAPORIZERS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1795602277.433211,
       "is_new": false
     },
     {
-      "asin": "B0GWCCBDRR",
-      "title": "Marvel's Wolverine - PlayStation 5",
-      "link": "https://www.amazon.com.br/PlayStation-Marvels-Wolverine-5/dp/B0GWCCBDRR",
-      "current_price": 211.0,
-      "original_price": 399.9,
-      "discount": 47.2,
-      "difference": 188.9,
+      "asin": "MLB5708618627",
+      "title": "Lixeira Automática Inteligente 14L com Sensor Infravermelho Tampa Automática Sem Toque USB Recarregável Anti Odor",
+      "link": "https://www.mercadolivre.com.br/lixeira-automatica-inteligente-14l-com-sensor-infravermelho-tampa-automatica-sem-toque-usb-recarregavel-anti-odor/p/MLB72199856",
+      "current_price": 59.99,
+      "original_price": 257.99,
+      "discount": 76.7,
+      "difference": 198.0,
       "criteria": [
-        "47.2% OFF"
-      ],
-      "badge": "47% off",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/81HieNgPHTL._AC_UL210_SR210,210_.jpg",
-      "category": "[PHYSICAL_VIDEO_GAME_SOFTWARE]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797322286.687353,
-      "is_new": false
-    },
-    {
-      "asin": "MLB4737632999",
-      "title": "Lixeira Quadrada Preta 16L Inteligente Automática com Sensor para Banheiro e Cozinha",
-      "link": "https://www.mercadolivre.com.br/lixeira-quadrada-preta-16l-inteligente-automatica-com-sensor-para-banheiro-e-cozinha/p/MLB69618888",
-      "current_price": 61.73,
-      "original_price": 249.99,
-      "discount": 75.3,
-      "difference": 188.26,
-      "criteria": [
-        "75.3% OFF"
+        "76.7% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_985087-MLA110679666782_052026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_784288-MLA111667925646_062026-AB.webp",
       "category": "[WASTE_BASKETS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB5438177867",
-      "title": "Garrafa Termica 4l Inox Caneca 48 Horas Trabalho Quente Frio Garrafão 4000ml Para Água Café Chimarrão Tereré Suco Esportiva Portátil Antivazamento Tampa Dosadora Alças Cinta Ombro Acampamento Pescaria",
-      "link": "https://www.mercadolivre.com.br/garrafa-termica-4l-inox-caneca-48-horas-trabalho-quente-frio-garrafao-4000ml-para-agua-cafe-chimarrao-terere-suco-esportiva-portatil-antivazamento-tampa-dosadora-alcas-cinta-ombro-acampamento-pescaria/p/MLB80760202",
-      "current_price": 215.24,
-      "original_price": 399.9,
-      "discount": 46.2,
-      "difference": 184.66,
-      "criteria": [
-        "46.2% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_854544-MLA118276366484_102026-AB.webp",
-      "category": "[THERMOSES]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
@@ -61826,6 +62046,24 @@
       "is_new": false
     },
     {
+      "asin": "MLB7876067708",
+      "title": "Sapato Scarpin Feminino Benévola Napa Salto Grosso Conforto Marrom Café Avelã Bico Fino 37 Br",
+      "link": "https://www.mercadolivre.com.br/sapato-scarpin-feminino-benevola-napa-salto-grosso-conforto/up/MLBU5628952957",
+      "current_price": 128.97,
+      "original_price": 299.99,
+      "discount": 57.0,
+      "difference": 171.02,
+      "criteria": [
+        "57.0% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 7",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_820781-MLB120777342550_112026-AB.webp",
+      "category": "[HEELS_AND_WEDGES]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
       "asin": "B07FN1MZBH",
       "title": "Controle sem fio PlayStation Dualshock 4™ - Preto",
       "link": "https://www.amazon.com.br/Controle-Dualshock-PlayStation-4-Preto/dp/B07FN1MZBH",
@@ -61839,170 +62077,62 @@
       "badge": "43% off",
       "image": "https://images-na.ssl-images-amazon.com/images/I/61kwdPH8+xL._AC_UL210_SR210,210_.jpg",
       "category": "🎮 Games & Lazer",
-      "last_seen": 1797537372.165999,
+      "last_seen": 1797549559.903462,
       "discovery_ts": 1793328950.708677,
       "is_new": false
     },
     {
-      "asin": "MLB5768800560",
-      "title": "Pantalona Wide Jeans Sem Lycra",
-      "link": "https://produto.mercadolivre.com.br/MLB-5768800560-pantalona-wide-jeans-sem-lycra-_JM",
-      "current_price": 107.99,
-      "original_price": 249.99,
-      "discount": 56.8,
-      "difference": 142.0,
+      "asin": "MLB7372542996",
+      "title": "Sandália Anacapri Salto Bloco Sunset Social Calce Fácil Dourado 35 Br",
+      "link": "https://www.mercadolivre.com.br/sandalia-anacapri-salto-bloco-sunset-social-calce-facil/up/MLBU4641482563",
+      "current_price": 149.99,
+      "original_price": 289.99,
+      "discount": 48.3,
+      "difference": 140.0,
       "criteria": [
-        "56.8% OFF"
+        "48.3% OFF"
       ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_848077-MLB93785932610_102025-AB.webp",
-      "category": "[PANTS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1796879877.674044,
+      "badge": "🟡 ML | ÚLTIMA!",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_987296-MLB115859513733_082026-AB.webp",
+      "category": "[SANDALS_AND_CLOGS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB7396524712",
-      "title": "Varal Dobravel De Parede Ate 4 Metros 100% Aluminio Ate 80kg Alumínio/branco",
-      "link": "https://www.mercadolivre.com.br/varal-dobravel-de-parede-ate-4-metros-100-aluminio-ate-80kg/up/MLBU4679136231",
-      "current_price": 54.9,
-      "original_price": 196.23,
-      "discount": 72.0,
-      "difference": 141.33,
-      "criteria": [
-        "72.0% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_761073-MLB116411233950_092026-AB.webp",
-      "category": "[DRYING_RACKS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB7006107748",
-      "title": "Conjunto Feminino Linho Calça Pantalona E Blusa Regata",
-      "link": "https://produto.mercadolivre.com.br/MLB-7006107748-conjunto-feminino-linho-calca-pantalona-e-blusa-regata-_JM",
-      "current_price": 57.99,
-      "original_price": 189.99,
-      "discount": 69.5,
-      "difference": 132.0,
-      "criteria": [
-        "69.5% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_767685-MLB112399341046_062026-AB.webp",
-      "category": "👕 Moda & Acessórios",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1785814979.82702,
-      "is_new": false
-    },
-    {
-      "asin": "MLB4829246217",
-      "title": "Tênis Corrida Placa De Carbono Respirável Leve Unissex Violet Plain 8.5 Us",
-      "link": "https://www.mercadolivre.com.br/tenis-corrida-placa-de-carbono-respiravel-leve-unissex/up/MLBU4191412702",
-      "current_price": 74.43,
-      "original_price": 206.22,
-      "discount": 63.9,
-      "difference": 131.79,
-      "criteria": [
-        "63.9% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_995659-CBT112739439196_062026-AB.webp",
-      "category": "👕 Moda & Acessórios",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB6623574806",
-      "title": "Aquecedor Pintinho Campanula Resistencia Inox Blindada 110v",
-      "link": "https://www.mercadolivre.com.br/aquecedor-pintinho-campanula-resistencia-inox-blindada-110v/p/MLB67909386",
-      "current_price": 72.99,
+      "asin": "MLB4940951961",
+      "title": "Campânula Resistência Aquecedora De Pintinho Inox Blindada Cor Alumínio",
+      "link": "https://www.mercadolivre.com.br/campanula-resistencia-aquecedora-de-pintinho-inox-blindada-cor-aluminio/p/MLB67714324",
+      "current_price": 73.99,
       "original_price": 199,
-      "discount": 63.3,
-      "difference": 126.01,
+      "discount": 62.8,
+      "difference": 125.01,
       "criteria": [
-        "63.3% OFF"
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 10",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_917883-MLA115173998393_072026-AB.webp",
-      "category": "[ELECTRIC_HOME_HEATERS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB3918265585",
-      "title": "Triciclo Motoquinha Duas Cesta Vermelho Velocipede Infantil",
-      "link": "https://www.mercadolivre.com.br/triciclo-motoquinha-duas-cesta-vermelho-velocipede-infantil/p/MLB43861705",
-      "current_price": 100.9,
-      "original_price": 226.9,
-      "discount": 55.5,
-      "difference": 126.0,
-      "criteria": [
-        "55.5% OFF"
+        "62.8% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_737344-MLA112636894563_062026-AB.webp",
-      "category": "[KIDS_TRICYCLES]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "B0GM19N68Z",
-      "title": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Bege | Até 76h de Bateria, Drivers de 33 mm, JBL Pure Bass, Carga Rápida, 2 Microfones",
-      "link": "https://www.amazon.com.br/JBL-Ouvido-Bluetooth-Over-Ear-Bateria/dp/B0GM19N68Z",
-      "current_price": 175.0,
-      "original_price": 299.0,
-      "discount": 41.5,
-      "difference": 124.0,
-      "criteria": [
-        "41.5% OFF"
-      ],
-      "badge": "41% off",
-      "image": "https://images-na.ssl-images-amazon.com/images/I/61OpvJFPISL._AC_UL210_SR210,210_.jpg",
-      "category": "[HEADPHONES]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB5106832697",
-      "title": "Aquecedora Campânula para aviário pintinhos pet suinos porcos",
-      "link": "https://www.mercadolivre.com.br/aquecedora-campanula-para-aviario-pintinhos-pet-suinos-porcos/p/MLB75833377",
-      "current_price": 78.9,
-      "original_price": 199,
-      "discount": 60.4,
-      "difference": 120.1,
-      "criteria": [
-        "60.4% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_988217-MLA122958469259_122026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_799491-MLA110181251621_042026-AB.webp",
       "category": "[ELECTRIC_HOME_HEATERS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB5610541793",
-      "title": "Aquecedor De Mãos Dobrável De Aquecimento Rápido Ptc Portabl 220v 127v",
-      "link": "https://www.mercadolivre.com.br/aquecedor-de-maos-dobravel-de-aquecimento-rapido-ptc-portabl/up/MLBU6050652976",
-      "current_price": 144.02,
-      "original_price": 263.69,
-      "discount": 45.4,
-      "difference": 119.67,
+      "asin": "MLB8012654506",
+      "title": "Mocassim Sapatilha Feminina Respirável  38",
+      "link": "https://www.mercadolivre.com.br/mocassim-sapatilha-feminina-respiravel/up/MLBU5956943364",
+      "current_price": 59.49,
+      "original_price": 178.81,
+      "discount": 66.7,
+      "difference": 119.32,
       "criteria": [
-        "45.4% OFF"
+        "66.7% OFF"
       ],
-      "badge": "🟡 ML | ÚLTIMAS 6",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_938258-CBT122378253527_112026-AB.webp",
-      "category": "[ELECTRIC_HOME_HEATERS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "badge": "🟡 ML | ÚLTIMAS 9",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_918997-CBT121789287817_112026-AB.webp",
+      "category": "[FLATS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
@@ -62024,147 +62154,129 @@
       "is_new": false
     },
     {
-      "asin": "MLB5516120435",
-      "title": "Vestido Jeans Tubinho Midi Com Fenda - Edição Limitada Lavagem Clara 42/44",
-      "link": "https://www.mercadolivre.com.br/vestido-jeans-tubinho-midi-com-fenda-edicao-limitada/up/MLBU5768665195",
-      "current_price": 79.99,
-      "original_price": 196.99,
-      "discount": 59.4,
-      "difference": 117.0,
+      "asin": "MLB8052928788",
+      "title": "Aquecedor De Mãos Cute Owl, 3 Níveis, Aquecimento Rápido, Po Amarelo",
+      "link": "https://www.mercadolivre.com.br/aquecedor-de-maos-cute-owl-3-niveis-aquecimento-rapido-po/up/MLBU6050809238",
+      "current_price": 63.35,
+      "original_price": 181.93,
+      "discount": 65.2,
+      "difference": 118.58,
       "criteria": [
-        "59.4% OFF"
+        "65.2% OFF"
       ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_672860-MLB119141319936_112026-AB.webp",
-      "category": "👕 Moda & Acessórios",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "badge": "🟡 ML | ÚLTIMAS 6",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_884153-CBT122378262163_112026-AB.webp",
+      "category": "[ELECTRIC_HOME_HEATERS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB4200705177",
-      "title": "Luminária Pendente Borboleta Decorativo Moderno Led 3 Cores 127/220v Dourado",
-      "link": "https://www.mercadolivre.com.br/luminaria-pendente-borboleta-decorativo-moderno-led-3-cores/up/MLBU3411905771",
-      "current_price": 78,
-      "original_price": 191.7,
-      "discount": 59.3,
-      "difference": 113.7,
+      "asin": "MLB6698344946",
+      "title": "Colcha Cobre Leito Queen Piquet Coração Com Franja Ss Têxtil Branco Coração",
+      "link": "https://www.mercadolivre.com.br/colcha-cobre-leito-queen-piquet-coracao-com-franja-ss-textil/up/MLBU3940161222",
+      "current_price": 89.99,
+      "original_price": 200,
+      "discount": 55.0,
+      "difference": 110.01,
       "criteria": [
-        "59.3% OFF"
+        "55.0% OFF"
       ],
-      "badge": "🟡 ML | ÚLTIMAS 4",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_762939-MLB92195642127_092025-AB.webp",
-      "category": "[FLOOR_CEILING_AND_WALL_LIGHTS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "badge": "🟡 ML | ÚLTIMAS 9",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_693779-MLB118220037624_102026-AB.webp",
+      "category": "❄️ Eletrodomésticos & Casa",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB5348141697",
-      "title": "Vestido Jeans Modelador Tomara Que Caia Fenda Modela Bumbum Lavagem Clara 42/44",
-      "link": "https://www.mercadolivre.com.br/vestido-jeans-modelador-tomara-que-caia-fenda-modela-bumbum/up/MLBU5386971975",
-      "current_price": 79.99,
-      "original_price": 186.99,
-      "discount": 57.2,
-      "difference": 107.0,
+      "asin": "MLB5542232451",
+      "title": "Conjunto Feminino Cropped Um Ombro Só Com Flores 3d E Calça Pantalona Light Purple Pp",
+      "link": "https://www.mercadolivre.com.br/conjunto-feminino-cropped-um-ombro-so-com-flores-3d-e-calca-pantalona/up/MLBU5824056035",
+      "current_price": 123.48,
+      "original_price": 226.18,
+      "discount": 45.4,
+      "difference": 102.7,
       "criteria": [
-        "57.2% OFF"
+        "45.4% OFF"
       ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_702020-MLB117760309161_092026-AB.webp",
-      "category": "👕 Moda & Acessórios",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "badge": "🟡 ML | ÚLTIMAS 8",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_942783-CBT121242335423_112026-AB.webp",
+      "category": "[CLOTHING]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB5400295468",
-      "title": "Tamanco Petite Jolie Pulse, Ultraleve, Pisando Nas Nuvens",
-      "link": "https://produto.mercadolivre.com.br/MLB-5400295468-tamanco-petite-jolie-pulse-ultraleve-pisando-nas-nuvens-_JM",
-      "current_price": 143.99,
-      "original_price": 249.99,
-      "discount": 42.4,
-      "difference": 106.0,
-      "criteria": [
-        "42.4% OFF"
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 5",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_893648-MLB85077429595_052025-AB.webp",
-      "category": "[SANDALS_AND_CLOGS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB7997350042",
-      "title": "Kit 72 Caneta Acrílica Marcador Permanente À Prova D'água Colorido",
-      "link": "https://www.mercadolivre.com.br/kit-72-caneta-acrilica-marcador-permanente-prova-dagua/up/MLBU5925119036",
-      "current_price": 116,
-      "original_price": 220,
-      "discount": 47.3,
-      "difference": 104,
-      "criteria": [
-        "47.3% OFF"
-      ],
-      "badge": "🟡 ML | 20% VENDIDOS",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_658071-MLB120231535616_112026-AB.webp",
-      "category": "[MARKERS_AND_HIGHLIGHTERS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB7070653552",
-      "title": "Bicicleta Equilibrio 4 Rodas Sem Pedal Primeira Motoca 2 Ano Amarelo",
-      "link": "https://www.mercadolivre.com.br/bicicleta-equilibrio-4-rodas-sem-pedal-primeira-motoca-2-ano-amarelo/p/MLB74690482",
-      "current_price": 49.9,
-      "original_price": 149.9,
+      "asin": "MLB4654948929",
+      "title": "Óculos De Sol Polarizado Uv400 Masculino Feminino Gfmclub Marrom-claro Monaco",
+      "link": "https://www.mercadolivre.com.br/oculos-de-sol-polarizado-uv400-masculino-feminino-gfmclub/up/MLBU3936449903",
+      "current_price": 49.99,
+      "original_price": 150,
       "discount": 66.7,
-      "difference": 100.0,
+      "difference": 100.01,
       "criteria": [
         "66.7% OFF"
       ],
-      "badge": "🟡 ML | ÚLTIMAS 10",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_702297-MLA113970783523_062026-AB.webp",
-      "category": "[BALANCE_BICYCLES]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB6703777980",
-      "title": "Jogo De Lençol Berço Algodão Antialérgico Flores Bordadas Liso",
-      "link": "https://www.mercadolivre.com.br/jogo-de-lencol-berco-algodao-antialergico/up/MLBU3930951281",
-      "current_price": 55.99,
-      "original_price": 150,
-      "discount": 62.7,
-      "difference": 94.01,
-      "criteria": [
-        "62.7% OFF"
-      ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_605398-MLB102923011048_012026-AB.webp",
-      "category": "[BED_SHEETS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB8052465330",
-      "title": "Vestido Feminino Tricô Barra Franjada Moda Festa Elegante Creme Tricô Único",
-      "link": "https://www.mercadolivre.com.br/vestido-feminino-trico-barra-franjada-moda-festa-elegante/up/MLBU6035934712",
-      "current_price": 65.99,
-      "original_price": 159.9,
-      "discount": 58.7,
-      "difference": 93.91,
-      "criteria": [
-        "58.7% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_927530-MLB122372256211_112026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_873797-MLB110343031782_052026-AB.webp",
       "category": "👕 Moda & Acessórios",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB4445274167",
+      "title": "Tênis Esportivo Feminino Actvitta Caminhada Drop 8 Mm Macio",
+      "link": "https://produto.mercadolivre.com.br/MLB-4445274167-tnis-esportivo-feminino-actvitta-caminhada-drop-8-mm-macio-_JM",
+      "current_price": 123.99,
+      "original_price": 219.99,
+      "discount": 43.6,
+      "difference": 96.0,
+      "criteria": [
+        "43.6% OFF"
+      ],
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_781844-MLB106723370918_022026-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB7854252994",
+      "title": "Vestido Festa Alça Costura Longo Elegante Madrinha Convidada Vermelho Liso G (42-44)",
+      "link": "https://www.mercadolivre.com.br/vestido-festa-alca-costura-longo-elegante-madrinha-convidada/up/MLBU5627642070",
+      "current_price": 109.99,
+      "original_price": 199.99,
+      "discount": 45.0,
+      "difference": 90.0,
+      "criteria": [
+        "45.0% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMA!",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_673472-MLB119861792353_102026-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1795125027.336724,
+      "is_new": false
+    },
+    {
+      "asin": "MLB7854240416",
+      "title": "Vestido Festa Alça Costura Longo Elegante Madrinha Convidada Azul Celeste Liso M (36-40)",
+      "link": "https://www.mercadolivre.com.br/vestido-festa-alca-costura-longo-elegante-madrinha-convidada/up/MLBU5627638578",
+      "current_price": 109.99,
+      "original_price": 199.99,
+      "discount": 45.0,
+      "difference": 90.0,
+      "criteria": [
+        "45.0% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 2",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_859566-MLB118217249292_102026-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797460106.905275,
       "is_new": false
     },
     {
@@ -62186,6 +62298,24 @@
       "is_new": false
     },
     {
+      "asin": "MLB7809731456",
+      "title": "Sapatilha Infantil Menina Klin Off-white Flores E Strass Off White 25 Br",
+      "link": "https://www.mercadolivre.com.br/sapatilha-infantil-menina-klin-off-white-flores-e-strass/up/MLBU5481900671",
+      "current_price": 117.05,
+      "original_price": 203.9,
+      "discount": 42.6,
+      "difference": 86.85,
+      "criteria": [
+        "42.6% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 4",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_763409-MLB117712629858_102026-AB.webp",
+      "category": "[FLATS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
       "asin": "B09B18KMHD",
       "title": "Ventilador de Mesa Mondial VSP-40-W Super Power 40CM Branco 110V",
       "link": "https://www.amazon.com.br/MONDIAL-Ventilador-Mesa-Super-Power/dp/B09B18KMHD",
@@ -62199,26 +62329,26 @@
       "badge": "45% off",
       "image": "https://images-na.ssl-images-amazon.com/images/I/81hyEnl5kiL._AC_UL210_SR210,210_.jpg",
       "category": "[ELECTRIC_FAN]",
-      "last_seen": 1797537372.165999,
+      "last_seen": 1797549559.903462,
       "discovery_ts": 1797432923.184097,
       "is_new": false
     },
     {
-      "asin": "MLB8077355954",
-      "title": "Varal Roupas De Parede Reforçado Para Muro Suporta 120kg Aço Preto",
-      "link": "https://www.mercadolivre.com.br/varal-roupas-de-parede-reforcado-para-muro-suporta-120kg-aco/up/MLBU6115094610",
-      "current_price": 113.79,
-      "original_price": 199,
-      "discount": 42.8,
-      "difference": 85.21,
+      "asin": "MLB8007772510",
+      "title": "Chinela Slide Nuvem Sandalia Confortavel Masculina Adulto Azul Antiderrapante 39/40",
+      "link": "https://www.mercadolivre.com.br/chinela-slide-nuvem-sandalia-confortavel-masculina-adulto/up/MLBU5946930904",
+      "current_price": 51.99,
+      "original_price": 136,
+      "discount": 61.8,
+      "difference": 84.01,
       "criteria": [
-        "42.8% OFF"
+        "61.8% OFF"
       ],
-      "badge": "🟡 ML | ÚLTIMAS 5",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_823479-MLB121920824696_122026-AB.webp",
-      "category": "[DRYING_RACKS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_728692-MLB122353673495_112026-AB.webp",
+      "category": "[SANDALS_AND_CLOGS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
@@ -62240,165 +62370,291 @@
       "is_new": false
     },
     {
-      "asin": "MLB4969733913",
-      "title": "Papete Feminina Beira Rio Strass Confortável Original Luxo Nude Strass 38 Br",
-      "link": "https://www.mercadolivre.com.br/papete-feminina-beira-rio-strass-confortavel-original-luxo/up/MLBU4517640622",
-      "current_price": 73.29,
-      "original_price": 139.99,
-      "discount": 47.6,
-      "difference": 66.7,
+      "asin": "MLB7445976840",
+      "title": "Ventilador Portatil Mini 2 Em 1 Mesa E Mão 3 Velocidade",
+      "link": "https://www.mercadolivre.com.br/ventilador-portatil-mini-2-em-1-mesa-e-mao-3-velocidade/up/MLBU4808163264",
+      "current_price": 50,
+      "original_price": 132.9,
+      "discount": 62.4,
+      "difference": 82.9,
       "criteria": [
-        "47.6% OFF"
+        "62.4% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_859755-MLB123048032257_122026-AB.webp",
-      "category": "[SANDALS_AND_CLOGS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_911235-MLB114982097586_082026-AB.webp",
+      "category": "❄️ Eletrodomésticos & Casa",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797432923.184097,
       "is_new": false
     },
     {
-      "asin": "MLB6968115904",
-      "title": "Capa Capinha Para Motorola Moto Edge 70 Pro 5g Case Mag Safe",
-      "link": "https://www.mercadolivre.com.br/capa-capinha-para-motorola-moto-edge-70-pro-5g-case-mag-safe/up/MLBU4093481189",
-      "current_price": 35.49,
-      "original_price": 99,
-      "discount": 64.2,
-      "difference": 63.51,
+      "asin": "MLB7965250220",
+      "title": "Vestido Feminino Tubinho Um Ombro Só Em Tule Festa Luxo Vermelho Liso M",
+      "link": "https://www.mercadolivre.com.br/vestido-feminino-tubinho-um-ombro-so-em-tule-festa-luxo/up/MLBU5807011939",
+      "current_price": 77.99,
+      "original_price": 159.9,
+      "discount": 51.2,
+      "difference": 81.91,
       "criteria": [
-        "64.2% OFF"
+        "51.2% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_909782-MLB119270616444_112026-AB.webp",
-      "category": "[CELLPHONE_CASES_AND_COVERS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB3961136099",
-      "title": "Kit 3 Protetor Contra Raios Para Eletrodomésticos Original",
-      "link": "https://produto.mercadolivre.com.br/MLB-3961136099-kit-3-protetor-contra-raios-para-eletrodomesticos-original-_JM",
-      "current_price": 87.99,
-      "original_price": 150.19,
-      "discount": 41.4,
-      "difference": 62.2,
-      "criteria": [
-        "41.4% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_855145-MLB117242144152_102026-AB.webp",
-      "category": "[PLUG_ADAPTERS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB4783754022",
-      "title": "Scarpin Social Com Tira Strass Salto Fino Alto Elegante",
-      "link": "https://produto.mercadolivre.com.br/MLB-4783754022-scarpin-social-com-tira-strass-salto-fino-alto-elegante-_JM",
-      "current_price": 69.9,
-      "original_price": 129.99,
-      "discount": 46.2,
-      "difference": 60.09,
-      "criteria": [
-        "46.2% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_909488-MLB105447787401_012026-AB.webp",
-      "category": "[HEELS_AND_WEDGES]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1796986199.808352,
-      "is_new": false
-    },
-    {
-      "asin": "MLB7143716086",
-      "title": "Caminhão De Brinquedo Carreta Basculante Réplica Iveco 1:30 Vermelho",
-      "link": "https://www.mercadolivre.com.br/caminhao-de-brinquedo-carreta-basculante-replica-iveco-130/up/MLBU4264986859",
-      "current_price": 62.99,
-      "original_price": 114.69,
-      "discount": 45.1,
-      "difference": 51.7,
-      "criteria": [
-        "45.1% OFF"
-      ],
-      "badge": "🟡 ML | ÚLTIMAS 5",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_965451-MLB122193115917_112026-AB.webp",
-      "category": "[DIECAST_VEHICLES]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB4223992611",
-      "title": "Kit Com 2 Regatas Básicas Femininas Slim Em Ribana Canelada ",
-      "link": "https://produto.mercadolivre.com.br/MLB-4223992611-kit-com-2-regatas-basicas-femininas-slim-em-ribana-canelada-_JM",
-      "current_price": 71.99,
-      "original_price": 119.99,
-      "discount": 40.0,
-      "difference": 48.0,
-      "criteria": [
-        "40.0% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_933117-MLB112700756231_062026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_708886-MLB121129904219_112026-AB.webp",
       "category": "👕 Moda & Acessórios",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB7694084424",
-      "title": "Cordão de LED 200 Luzes Branco Verdadeiro Solar para Exterior 22m, IP65",
-      "link": "https://www.mercadolivre.com.br/cordao-de-led-200-luzes-branco-verdadeiro-solar-para-exterior-22m-ip65/p/MLB53552105",
-      "current_price": 23.69,
-      "original_price": 69.9,
-      "discount": 66.1,
-      "difference": 46.21,
+      "asin": "MLB7236298520",
+      "title": "Sandália Salto Bloco Feminina Beira Rio Confortável Casual Marrom 37",
+      "link": "https://www.mercadolivre.com.br/sandalia-salto-bloco-feminina-beira-rio-confortavel-casual/up/MLBU4418187278",
+      "current_price": 69.99,
+      "original_price": 149.9,
+      "discount": 53.3,
+      "difference": 79.91,
       "criteria": [
-        "66.1% OFF"
+        "53.3% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_751704-MLA119645766792_112026-AB.webp",
-      "category": "[CHRISTMAS_AND_DECORATIVE_STRINGS_LIGHTS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
-      "is_new": false
-    },
-    {
-      "asin": "MLB4275609441",
-      "title": "Sandália Feminina Gladiadora Uso Comum",
-      "link": "https://produto.mercadolivre.com.br/MLB-4275609441-sandalia-feminina-gladiadora-uso-comum-_JM",
-      "current_price": 66,
-      "original_price": 111.43,
-      "discount": 40.8,
-      "difference": 45.43,
-      "criteria": [
-        "40.8% OFF"
-      ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_694360-MLB96394928319_102025-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_892336-MLB113721120574_072026-AB.webp",
       "category": "[SANDALS_AND_CLOGS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB5015606285",
-      "title": "Conjunto Bebê Menino Body Regata E Tapa Fraldas Algodão Sued Conjunto Body Bebe 04 M - 3 A 6 Meses",
-      "link": "https://www.mercadolivre.com.br/conjunto-bebe-menino-body-regata-e-tapa-fraldas-algodao-sued/up/MLBU4615718085",
-      "current_price": 36.39,
-      "original_price": 79,
-      "discount": 53.9,
-      "difference": 42.61,
+      "asin": "MLB5611561533",
+      "title": "Macacão Pantacourt Feminino Canelado Decote V Com Bolsos Preto M",
+      "link": "https://www.mercadolivre.com.br/macacao-pantacourt-feminino-canelado-decote-v-com-bolsos/up/MLBU6052993800",
+      "current_price": 47.69,
+      "original_price": 119.9,
+      "discount": 60.2,
+      "difference": 72.21,
       "criteria": [
-        "53.9% OFF"
+        "60.2% OFF"
       ],
-      "badge": "🟡 ML | ÚLTIMAS 5",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_802951-MLB114431227324_082026-AB.webp",
-      "category": "[BABY_CLOTHING_SETS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_897554-MLB120612962588_112026-AB.webp",
+      "category": "[JUMPSUITS_AND_OVERALLS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1797432923.184097,
+      "is_new": false
+    },
+    {
+      "asin": "B08VBXJY7P",
+      "title": "Whisky Johnnie Walker Blonde 750ml",
+      "link": "https://www.amazon.com.br/Whisky-Johnnie-Walker-Blonde-700ml/dp/B08VBXJY7P",
+      "current_price": 44.9,
+      "original_price": 115.9,
+      "discount": 61.3,
+      "difference": 71.0,
+      "criteria": [
+        "61.3% OFF"
+      ],
+      "badge": "61% off",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/51JsUkgA+KL._AC_UL210_SR210,210_.jpg",
+      "category": "🛒 Supermercado & Bebidas",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1784607971.268491,
+      "is_new": false
+    },
+    {
+      "asin": "MLB5575677767",
+      "title": "Ventilador De Mesa Usb Recarregável 5 Velocidades Cinza",
+      "link": "https://www.mercadolivre.com.br/ventilador-escritorio-usb-recargable-5-vels-tactil/p/MLB2087000708",
+      "current_price": 44.54,
+      "original_price": 113.67,
+      "discount": 60.8,
+      "difference": 69.13,
+      "criteria": [
+        "60.8% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 6",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_922079-CBT120044371738_112026-AB.webp",
+      "category": "❄️ Eletrodomésticos & Casa",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB1588936591",
+      "title": "Vestidos Evangelicos De Renda Com Bojo Tubinho",
+      "link": "https://produto.mercadolivre.com.br/MLB-1588936591-vestidos-evangelicos-de-renda-com-bojo-tubinho-_JM",
+      "current_price": 74.89,
+      "original_price": 140,
+      "discount": 46.5,
+      "difference": 65.11,
+      "criteria": [
+        "46.5% OFF"
+      ],
+      "badge": "🟡 ML | 12% VENDIDOS",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_965896-MLB73177079440_122023-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB7840030110",
+      "title": "Chinelo Coca-cola Sprint Confortável Antiderrapante Preto E Branco 36 Br",
+      "link": "https://www.mercadolivre.com.br/chinelo-coca-cola-sprint-confortavel-antiderrapante/up/MLBU5548927765",
+      "current_price": 38.8,
+      "original_price": 99.99,
+      "discount": 61.2,
+      "difference": 61.19,
+      "criteria": [
+        "61.2% OFF"
+      ],
+      "badge": "🟡 ML | 40% VENDIDOS",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_793554-MLB119722108937_102026-AB.webp",
+      "category": "[SANDALS_AND_CLOGS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1796420305.8604,
+      "is_new": false
+    },
+    {
+      "asin": "MLB5188834105",
+      "title": "Sandália Salto Feminina Beira Rio Elástico Elegante Casual Marrom 38",
+      "link": "https://www.mercadolivre.com.br/sandalia-salto-feminina-beira-rio-elastico-elegante-casual/up/MLBU5081981127",
+      "current_price": 69.59,
+      "original_price": 129.9,
+      "discount": 46.4,
+      "difference": 60.31,
+      "criteria": [
+        "46.4% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 2",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_757867-MLB117205181149_092026-AB.webp",
+      "category": "[SANDALS_AND_CLOGS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB4833700389",
+      "title": "Tênis Corrida Com Placa De Carbono Leves Unissex Branco Plain 10 Us",
+      "link": "https://www.mercadolivre.com.br/tenis-corrida-com-placa-de-carbono-leves-unissex/up/MLBU4180560153",
+      "current_price": 74.84,
+      "original_price": 132.54,
+      "discount": 43.5,
+      "difference": 57.7,
+      "criteria": [
+        "43.5% OFF"
+      ],
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_749892-CBT112785581138_072026-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB7523865688",
+      "title": "Anel Meia Aliança Prata 925 Fino E Delicado Azul 12",
+      "link": "https://www.mercadolivre.com.br/anel-meia-alianca-prata-925-fino-e-delicado/up/MLBU4973649236",
+      "current_price": 47.49,
+      "original_price": 103.8,
+      "discount": 54.2,
+      "difference": 56.31,
+      "criteria": [
+        "54.2% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 2",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_900475-MLB115401910734_082026-AB.webp",
+      "category": "[RINGS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB7432636976",
+      "title": "Carregador Parede 240W Turbo GaN Dual Porta USB-C USB-A Super Rápido Bivolt Fosco Amarelo",
+      "link": "https://www.mercadolivre.com.br/carregador-parede-240w-turbo-gan-dual-porta-usb-c-usb-a-super-rapido-bivolt-fosco-amarelo/p/MLB76400136",
+      "current_price": 32.99,
+      "original_price": 79.9,
+      "discount": 58.7,
+      "difference": 46.91,
+      "criteria": [
+        "58.7% OFF"
+      ],
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_798066-MLA118829893698_102026-AB.webp",
+      "category": "[MOBILE_DEVICE_CHARGERS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB5647427383",
+      "title": "Boné Corrida E Academia Tecido Dryfit Respirável Unissex Verde-claro Un Liso",
+      "link": "https://www.mercadolivre.com.br/bone-corrida-e-academia-tecido-dryfit-respiravel-unissex/up/MLBU6106984643",
+      "current_price": 31.72,
+      "original_price": 78,
+      "discount": 59.3,
+      "difference": 46.28,
+      "criteria": [
+        "59.3% OFF"
+      ],
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_844967-MLB121238841302_122026-AB.webp",
+      "category": "[HATS_AND_CAPS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB4165727277",
+      "title": "Sandália Feminina Rasteira Esfera Fivela Moderna Festa",
+      "link": "https://produto.mercadolivre.com.br/MLB-4165727277-sandalia-feminina-rasteira-esfera-fivela-moderna-festa-_JM",
+      "current_price": 35.99,
+      "original_price": 78.97,
+      "discount": 54.4,
+      "difference": 42.98,
+      "criteria": [
+        "54.4% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 4",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_761257-MLB90287248347_082025-AB.webp",
+      "category": "[SANDALS_AND_CLOGS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB7481093826",
+      "title": "Pantufa Nuvem Antiderrapante Ultra Macio Leve Forrada Fofa Lilás Liso 33.34 Br",
+      "link": "https://www.mercadolivre.com.br/pantufa-nuvem-antiderrapante-ultra-macio-leve-forrada-fofa/up/MLBU4901054870",
+      "current_price": 27.99,
+      "original_price": 69.9,
+      "discount": 60.0,
+      "difference": 41.91,
+      "criteria": [
+        "60.0% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 4",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_862743-MLB116556044073_082026-AB.webp",
+      "category": "[SLIPPERS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1795602277.433211,
+      "is_new": false
+    },
+    {
+      "asin": "MLB5573555885",
+      "title": "Vestido  Longo Elegante Decotado Luxuoso Chic Festa Preto Liso Gg",
+      "link": "https://www.mercadolivre.com.br/vestido-longo-elegante-decotado-luxuoso-chic-festa/up/MLBU5953340236",
+      "current_price": 57.99,
+      "original_price": 99.9,
+      "discount": 42.0,
+      "difference": 41.91,
+      "criteria": [
+        "42.0% OFF"
+      ],
+      "badge": "🟡 ML | POPULAR",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_614173-MLB121760834537_112026-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
@@ -62420,81 +62676,189 @@
       "is_new": false
     },
     {
-      "asin": "MLB6612154656",
-      "title": "Kit 5 Panos De Prato Jacquard Atoalhado Felpudo Copa Premium",
-      "link": "https://produto.mercadolivre.com.br/MLB-6612154656-kit-5-panos-de-prato-jacquard-atoalhado-felpudo-copa-premium-_JM",
-      "current_price": 28.11,
-      "original_price": 59.9,
-      "discount": 53.1,
-      "difference": 31.79,
+      "asin": "MLB6407896652",
+      "title": "Pantufa Chinelo De Quarto Unissex Ultra Macio Borracha Eva",
+      "link": "https://produto.mercadolivre.com.br/MLB-6407896652-pantufa-chinelo-de-quarto-unissex-ultra-macio-borracha-eva-_JM",
+      "current_price": 20.29,
+      "original_price": 59.99,
+      "discount": 66.2,
+      "difference": 39.7,
       "criteria": [
-        "53.1% OFF"
+        "66.2% OFF"
       ],
-      "badge": "🟡 ML | ÚLTIMAS 10",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_928121-MLB109511789404_042026-AB.webp",
-      "category": "[KITCHEN_TOWELS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "badge": "🟡 ML | ÚLTIMAS 4",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_827592-MLB107375928790_032026-AB.webp",
+      "category": "[SLIPPERS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB5576788105",
-      "title": "Kit Difusor Elétrico Via Aroma Standard + Uma Essência Capim Limão 127/220v",
-      "link": "https://www.mercadolivre.com.br/kit-difusor-eletrico-via-aroma-standard-uma-essencia/up/MLBU5905984511",
-      "current_price": 37.99,
-      "original_price": 68.99,
-      "discount": 44.9,
-      "difference": 31.0,
+      "asin": "MLB7824159012",
+      "title": "Sandália Anabela Slide Feminina Verão Branco 37",
+      "link": "https://www.mercadolivre.com.br/sandalia-anabela-slide-feminina-verao/up/MLBU5559241322",
+      "current_price": 38.95,
+      "original_price": 78.01,
+      "discount": 50.1,
+      "difference": 39.06,
       "criteria": [
-        "44.9% OFF"
+        "50.1% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 2",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_763928-CBT117909006174_102026-AB.webp",
+      "category": "[SANDALS_AND_CLOGS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB5506486173",
+      "title": "10 Un 19cm Prato Sobremesa Descartável De Luxo Metalizado Branco / Borda Dourada",
+      "link": "https://www.mercadolivre.com.br/10-un-19cm-prato-sobremesa-descartavel-de-luxo-metalizado/up/MLBU5747526083",
+      "current_price": 45.99,
+      "original_price": 81.41,
+      "discount": 43.5,
+      "difference": 35.42,
+      "criteria": [
+        "43.5% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMA!",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_765848-MLB120751835883_112026-AB.webp",
+      "category": "[DISPOSABLE_PLATES]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB7861728148",
+      "title": "Chinelo Coca Cola Flam Casual Confortável Moderno Preto 35 Br",
+      "link": "https://www.mercadolivre.com.br/chinelo-coca-cola-flam-casual-confortavel-moderno/up/MLBU5645123284",
+      "current_price": 46.21,
+      "original_price": 79.99,
+      "discount": 42.2,
+      "difference": 33.78,
+      "criteria": [
+        "42.2% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_975781-MLB121816647043_112026-AB.webp",
-      "category": "[ELECTRIC_OIL_DIFFUSERS_HUMIDIFIERS_AND_VAPORIZERS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_722557-MLB118288897344_102026-AB.webp",
+      "category": "[SANDALS_AND_CLOGS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB5576762531",
-      "title": "Kit Difusor Elétrico Via Aroma Standard + Uma Essência Alecrim 127/220v",
-      "link": "https://www.mercadolivre.com.br/kit-difusor-eletrico-via-aroma-standard-uma-essencia/up/MLBU5905981345",
-      "current_price": 37.99,
-      "original_price": 68.99,
-      "discount": 44.9,
-      "difference": 31.0,
+      "asin": "MLB4293624667",
+      "title": "Rasteirinha Moleca Feminina Tira Strass Brilho Confortável",
+      "link": "https://produto.mercadolivre.com.br/MLB-4293624667-rasteirinha-moleca-feminina-tira-strass-brilho-confortavel-_JM",
+      "current_price": 37.29,
+      "original_price": 69.9,
+      "discount": 46.7,
+      "difference": 32.61,
       "criteria": [
-        "44.9% OFF"
+        "46.7% OFF"
       ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_772381-MLB121816647851_112026-AB.webp",
-      "category": "[ELECTRIC_OIL_DIFFUSERS_HUMIDIFIERS_AND_VAPORIZERS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "badge": "🟡 ML | 26% VENDIDOS",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_646722-MLB97572149803_112025-AB.webp",
+      "category": "[SANDALS_AND_CLOGS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB7916170896",
-      "title": "Orquídeas Artificiais com Vaso 3 Ramos 21 Flores Realistas Decoração Ideal para Enfeitar Sala Escritório Mesa Bancadas Varias Cores",
-      "link": "https://www.mercadolivre.com.br/orquideas-artificiais-com-vaso-3-ramos-21-flores-realistas-decoracao-ideal-para-enfeitar-sala-escritorio-mesa-bancadas-varias-cores/p/MLB79183188",
-      "current_price": 29.99,
-      "original_price": 59.9,
-      "discount": 49.9,
-      "difference": 29.91,
+      "asin": "MLB5210043131",
+      "title": "Kit 3 Blusa Suplex Decote Quadrado Regata Feminina Lisa Preto/branco/marrom 36 - 38",
+      "link": "https://www.mercadolivre.com.br/kit-3-blusa-suplex-decote-quadrado-regata-feminina-lisa/up/MLBU5121682405",
+      "current_price": 47.99,
+      "original_price": 79.99,
+      "discount": 40.0,
+      "difference": 32.0,
       "criteria": [
-        "49.9% OFF"
+        "40.0% OFF"
       ],
-      "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_693335-MLA117489959135_092026-AB.webp",
-      "category": "[ARTIFICIAL_FLOWERS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "badge": "🟡 ML | ÚLTIMAS 4",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_763208-MLB115952190812_092026-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB5379962399",
-      "title": "Boné Confortável Dry Fit Corrida Sol Secagem Rápida Academia Cinza Único Liso",
-      "link": "https://www.mercadolivre.com.br/bone-confortavel-dry-fit-corrida-sol-secagem-rapida-academia/up/MLBU5458100501",
+      "asin": "MLB5621270767",
+      "title": "Rasteirinha Slide Feminina Tiras Cruzadas Black 37",
+      "link": "https://www.mercadolivre.com.br/rasteirinha-slide-feminina-tiras-cruzadas/up/MLBU6079771048",
+      "current_price": 37.27,
+      "original_price": 68.26,
+      "discount": 45.4,
+      "difference": 30.99,
+      "criteria": [
+        "45.4% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 4",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_983584-CBT120786555278_112026-AB.webp",
+      "category": "[SLIPPERS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB5621233589",
+      "title": "Rasteirinha Slide Feminina Tiras Cruzadas Red 43",
+      "link": "https://www.mercadolivre.com.br/rasteirinha-slide-feminina-tiras-cruzadas/up/MLBU6021197937",
+      "current_price": 36.93,
+      "original_price": 67.74,
+      "discount": 45.5,
+      "difference": 30.81,
+      "criteria": [
+        "45.5% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 6",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_736008-CBT122572325437_112026-AB.webp",
+      "category": "[SLIPPERS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB7950095944",
+      "title": "Chinelo Slide Feminino Em Eva Plataforma Leve Brown Lisa 37 Eu",
+      "link": "https://www.mercadolivre.com.br/chinelo-slide-feminino-em-eva-plataforma-leve/up/MLBU5777522983",
+      "current_price": 33,
+      "original_price": 60.47,
+      "discount": 45.4,
+      "difference": 27.47,
+      "criteria": [
+        "45.4% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 9",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_986619-CBT119228546668_112026-AB.webp",
+      "category": "[SLIPPERS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB5579189327",
+      "title": "Blusa Camiseta Manga Curta Canelada C/ Botão Casual Versátil Marrom Canelado G (42-46)",
+      "link": "https://www.mercadolivre.com.br/blusa-camiseta-manga-curta-canelada-c-botao-casual-versatil/up/MLBU5967116630",
+      "current_price": 28.69,
+      "original_price": 54.9,
+      "discount": 47.7,
+      "difference": 26.21,
+      "criteria": [
+        "47.7% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 4",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_764760-MLB121847053309_112026-AB.webp",
+      "category": "👕 Moda & Acessórios",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB7798769900",
+      "title": "Boné Confortável Dry Fit Corrida Sol Secagem Rápida Academia Branco Único Liso",
+      "link": "https://www.mercadolivre.com.br/bone-confortavel-dry-fit-corrida-sol-secagem-rapida-academia/up/MLBU5458102463",
       "current_price": 33.19,
       "original_price": 59,
       "discount": 43.7,
@@ -62503,34 +62867,34 @@
         "43.7% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_764488-MLB119227273761_102026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_973565-MLB117612845232_102026-AB.webp",
       "category": "[HATS_AND_CAPS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB4672586817",
-      "title": "Mini Ventilador Portátil De Mesa Recarregável Com Alça 14 Cm Preto 3.7v White Plástico 4",
-      "link": "https://www.mercadolivre.com.br/mini-ventilador-portatil-de-mesa-recarregavel-com-alca/up/MLBU3954214379",
-      "current_price": 30.52,
-      "original_price": 55.91,
-      "discount": 45.4,
-      "difference": 25.39,
+      "asin": "MLB7985930580",
+      "title": "Pantufa Peluciada Feminina Chinelo Quarto Macia Rosa E Pink 39.40 Br",
+      "link": "https://www.mercadolivre.com.br/pantufa-peluciada-feminina-chinelo-quarto-macia/up/MLBU5845719165",
+      "current_price": 28.49,
+      "original_price": 49.9,
+      "discount": 42.9,
+      "difference": 21.41,
       "criteria": [
-        "45.4% OFF"
+        "42.9% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_918602-CBT120182178784_112026-AB.webp",
-      "category": "[FANS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_668889-MLB119670375848_112026-AB.webp",
+      "category": "[SLIPPERS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1796471175.291952,
       "is_new": false
     },
     {
-      "asin": "MLB5283244221",
-      "title": "Desumidificador Evita Mofo Senamax Guarda Roupa Pote 130g Chá Branco Desumidificador",
-      "link": "https://www.mercadolivre.com.br/desumidificador-evita-mofo-senamax-guarda-roupa-pote-130g/up/MLBU5291425174",
+      "asin": "MLB5283255035",
+      "title": "Desumidificador Evita Mofo Senamax Guarda Roupa Pote 130g Lavanda Desumidificador",
+      "link": "https://www.mercadolivre.com.br/desumidificador-evita-mofo-senamax-guarda-roupa-pote-130g/up/MLBU5291425170",
       "current_price": 18.89,
       "original_price": 39.99,
       "discount": 52.8,
@@ -62539,28 +62903,64 @@
         "52.8% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_626206-MLB118140389015_092026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_617358-MLB116626808202_092026-AB.webp",
       "category": "[ELECTRIC_DEHUMIDIFIERS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     },
     {
-      "asin": "MLB5283234629",
-      "title": "Desumidificador Evita Mofo Senamax Guarda Roupa Pote 130g Natural Desumidificador",
-      "link": "https://www.mercadolivre.com.br/desumidificador-evita-mofo-senamax-guarda-roupa-pote-130g/up/MLBU5252943761",
-      "current_price": 18.89,
+      "asin": "MLB5283255037",
+      "title": "Desumidificador Evita Mofo Senamax Guarda Roupa Pote 130g Cereja E Avelã Desumidificador",
+      "link": "https://www.mercadolivre.com.br/desumidificador-evita-mofo-senamax-guarda-roupa-pote-130g/up/MLBU5291425172",
+      "current_price": 18.99,
       "original_price": 39.99,
-      "discount": 52.8,
-      "difference": 21.1,
+      "discount": 52.5,
+      "difference": 21.0,
       "criteria": [
-        "52.8% OFF"
+        "52.5% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_811767-MLB118129469723_092026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_615879-MLB118140007185_092026-AB.webp",
       "category": "[ELECTRIC_DEHUMIDIFIERS]",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB7613819458",
+      "title": "Essência Aromatizador Difusor Umidificador Ar Ambiente Kit 3 Cheirinho De Bebê Na",
+      "link": "https://www.mercadolivre.com.br/essencia-aromatizador-difusor-umidificador-ar-ambiente-kit-3-cheirinho-de-bebe-na/p/MLB78860801",
+      "current_price": 24.99,
+      "original_price": 45.9,
+      "discount": 45.6,
+      "difference": 20.91,
+      "criteria": [
+        "45.6% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 5",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_940188-MLA115664218350_092026-AB.webp",
+      "category": "[ELECTRIC_OIL_DIFFUSERS_HUMIDIFIERS_AND_VAPORIZERS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1795245892.375144,
+      "is_new": false
+    },
+    {
+      "asin": "MLB4871138427",
+      "title": "Essência Aromatizador Difusor Umidificador Ar Ambiente Kit 3 Limão Siciliano Na",
+      "link": "https://www.mercadolivre.com.br/essencia-aromatizador-difusor-umidificador-ar-ambiente-kit-3-limao-siciliano-na/p/MLB75234909",
+      "current_price": 25.39,
+      "original_price": 45.9,
+      "discount": 44.7,
+      "difference": 20.51,
+      "criteria": [
+        "44.7% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 5",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_962890-MLA114300204911_072026-AB.webp",
+      "category": "[ELECTRIC_OIL_DIFFUSERS_HUMIDIFIERS_AND_VAPORIZERS]",
+      "last_seen": 1797549559.903462,
+      "discovery_ts": 1795170949.002222,
       "is_new": false
     },
     {
@@ -62582,9 +62982,9 @@
       "is_new": false
     },
     {
-      "asin": "MLB5537411349",
-      "title": "Mini Ventilador Portátil De Mão Usb Recarregável Silencioso Cinza-escuro",
-      "link": "https://www.mercadolivre.com.br/mini-ventilador-portatil-de-mao-usb-recarregavel-silencioso/up/MLBU5867896812",
+      "asin": "MLB7963490066",
+      "title": "Mini Ventilador Turb Portatil Mesa Fácil Transportarar Livre Cinza-escuro",
+      "link": "https://www.mercadolivre.com.br/mini-ventilador-turb-portatil-mesa-facil-transportarar-livre/up/MLBU5804241177",
       "current_price": 25.75,
       "original_price": 44.4,
       "discount": 42.0,
@@ -62593,10 +62993,46 @@
         "42.0% OFF"
       ],
       "badge": "🟡 ML | POPULAR",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_804508-MLB119898956418_112026-AB.webp",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_636024-MLB120981705634_112026-AB.webp",
       "category": "❄️ Eletrodomésticos & Casa",
-      "last_seen": 1797521606.223818,
-      "discovery_ts": 1797521606.223818,
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB8059411848",
+      "title": "Boné Trucker Liso Com Tela Respirável Aba Curva Adulto Unissex Cáqui One Size Lisa",
+      "link": "https://www.mercadolivre.com.br/bone-trucker-liso-com-tela-respiravel-aba-curva-adulto-unissex/up/MLBU6007411153",
+      "current_price": 20.48,
+      "original_price": 37.56,
+      "discount": 45.5,
+      "difference": 17.08,
+      "criteria": [
+        "45.5% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 5",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_980745-CBT122478047369_112026-AB.webp",
+      "category": "[HATS_AND_CAPS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
+      "is_new": false
+    },
+    {
+      "asin": "MLB5616835649",
+      "title": "Boné Baseball Unissex Bordado Los Angeles Vintage Aba Curva Lavado Branco One Size Lisa",
+      "link": "https://www.mercadolivre.com.br/bone-baseball-unissex-bordado-los-angeles-vintage-aba-curva-lavado/up/MLBU6008326059",
+      "current_price": 19.73,
+      "original_price": 36.24,
+      "discount": 45.6,
+      "difference": 16.51,
+      "criteria": [
+        "45.6% OFF"
+      ],
+      "badge": "🟡 ML | ÚLTIMAS 5",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_947242-CBT122484409021_112026-AB.webp",
+      "category": "[HATS_AND_CAPS]",
+      "last_seen": 1797537372.165999,
+      "discovery_ts": 1797537372.165999,
       "is_new": false
     }
   ]
